@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <title>📊 داشبورد مکالمات</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+      body {
+        font-family: sans-serif;
+        background: #f9f9f9;
+        padding: 20px;
+        direction: rtl;
+      }
+      .log-box {
+        max-height: 400px;
+        overflow-y: scroll;
+        background: #fff;
+        padding: 10px;
+        margin-top: 20px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+      }
+      canvas {
+        max-width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>📊 داشبورد مکالمات بات</h2>
+
+    <canvas id="accuracyChart"></canvas>
+
+    <div class="log-box" id="logContainer"></div>
+
+    <script>
+      fetch("http://localhost:8000/logs")
+        .then((res) => res.json())
+        .then((data) => {
+          const logs = data.logs;
+          const logBox = document.getElementById("logContainer");
+
+          let success = 0,
+            total = 0,
+            searches = 0;
+
+          logs.forEach((item) => {
+            const el = document.createElement("div");
+            el.innerHTML = `
+            <strong>کاربر:</strong> ${item.user_message}<br>
+            <strong>ربات:</strong> ${item.bot_response}<br>
+            <small>intent: ${item.intent}</small>
+            <hr>
+          `;
+            logBox.appendChild(el);
+
+            total++;
+            if (item.bot_response && item.bot_response.length > 20) success++;
+            if (item.tag === "search") searches++;
+          });
+
+          const ctx = document.getElementById("accuracyChart").getContext("2d");
+          new Chart(ctx, {
+            type: "doughnut",
+            data: {
+              labels: ["✅ پاسخ موفق", "❌ پاسخ ضعیف", "🔍 جستجو شده"],
+              datasets: [
+                {
+                  label: "آمار پاسخ‌ها",
+                  data: [success, total - success, searches],
+                  backgroundColor: ["#4caf50", "#f44336", "#2196f3"],
+                },
+              ],
+            },
+          });
+        });
+    </script>
+  </body>
+</html>

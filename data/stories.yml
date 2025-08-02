@@ -1,0 +1,695 @@
+version: "3.1"
+
+stories:
+  - story: user greets the bot and asks how it is
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: user_says_good
+      - action: utter_ask_feedback_rating
+      - intent: ask_feedback
+      - action: utter_ask_feedback_rating
+
+  - story: user greets and asks about the bot's identity
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_bot_identity
+      - action: utter_bot_identity
+
+  - story: user greets and asks about the bot's age
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_bot_age
+      - action: utter_bot_age
+
+  - story: user greets and asks for a joke
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_bot_jokes
+      - action: utter_bot_jokes
+
+  - story: user greets and asks for encouragement
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: encouragement
+      - action: utter_encouragement
+
+  - story: user greets and asks for clarification
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_for_clarification
+      - action: utter_clarification
+
+  - story: user greets and thanks the bot
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - story: user greets and says goodbye
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: goodbye
+      - action: utter_goodbye
+  # Stories for Internship Application Deadline
+  - story: User asks about internship application deadline
+    steps:
+      - intent: submit_internship_application_deadline
+      - action: utter_submit_internship_application_deadline
+
+  # Stories for Internship Course Enrollment Process
+  - story: User asks about internship course enrollment process
+    steps:
+      - intent: internship_course_enrollment_process
+      - action: utter_internship_course_enrollment_process
+
+  # Stories for Actions After Internship Course Enrollment
+  - story: User asks about steps after internship enrollment
+    steps:
+      - intent: after_internship_course_enrollment
+      - action: utter_after_internship_course_enrollment
+
+  # Stories for Getting Internship Introduction Letter
+  - story: User asks how to get introduction letter
+    steps:
+      - intent: get_internship_introduction_letter
+      - action: utter_get_internship_introduction_letter
+
+  # Stories for Tracking Introduction Letter Status
+  - story: User asks to track introduction letter status
+    steps:
+      - intent: track_introduction_letter_status
+      - action: utter_track_introduction_letter_status
+
+  # Stories for Handling Returned Introduction Letter Request
+  - story: User asks what to do if introduction letter is returned
+    steps:
+      - intent: handle_returned_introduction_letter_request
+      - action: utter_handle_returned_introduction_letter_request
+
+  # Stories for Getting Valid Introduction Letter
+  - story: User asks how to get a valid introduction letter
+    steps:
+      - intent: get_valid_introduction_letter
+      - action: utter_get_valid_introduction_letter
+
+  # Stories for Handling Introduction Letter Without Electronic Signature
+  - story: User asks about letter without electronic signature
+    steps:
+      - intent: handle_introduction_letter_without_electronic_signature
+      - action: utter_handle_introduction_letter_without_electronic_signature
+
+  # Stories for Presenting Introduction Letter
+  - story: User asks what to do after receiving introduction letter
+    steps:
+      - intent: present_introduction_letter
+      - action: utter_present_introduction_letter
+
+  # Stories for internship period process
+  - story: User asks about internship period process
+    steps:
+      - intent: internship_period_process
+      - action: utter_internship_period_process
+
+  # Stories for periodic reports during internship
+  - story: User asks about periodic reports during internship
+    steps:
+      - intent: periodic_reports_during_internship
+      - action: utter_periodic_reports_during_internship
+
+  # Stories for submitting internship report booklet
+  - story: User asks about submitting internship report
+    steps:
+      - intent: submit_internship_report_booklet
+      - action: utter_submit_internship_report_booklet
+
+  # Stories for student file transfer after grades finalized
+  - story: User asks about file transfer after grades
+    steps:
+      - intent: student_file_transfer_after_grades_finalized
+      - action: utter_student_file_transfer_after_grades_finalized
+
+  # Stories for changing student status to graduated
+  - story: User asks about changing status to graduated
+    steps:
+      - intent: change_student_status_to_graduated
+      - action: utter_change_student_status_to_graduated
+
+  # Stories for clearance request timeline
+  - story: User asks about clearance request timeline
+    steps:
+      - intent: clearance_request_timeline
+      - action: utter_clearance_request_timeline
+
+  # Stories for registering graduation clearance request
+  - story: User asks how to register clearance request
+    steps:
+      - intent: register_graduation_clearance_request
+      - action: utter_register_graduation_clearance_request
+
+  # Stories for no in-person clearance required
+  - story: User asks if in-person clearance is required
+    steps:
+      - intent: no_in_person_clearance_required
+      - action: utter_no_in_person_clearance_required
+
+  # Stories for checking student debts for clearance
+  - story: User asks to check debts for clearance
+    steps:
+      - intent: check_student_debts_for_clearance
+      - action: utter_check_student_debts_for_clearance
+
+  # Stories for tracking clearance status
+  - story: User asks to track clearance status
+    steps:
+      - intent: track_clearance_status
+      - action: utter_track_clearance_status
+
+  # Stories for clearance action notification
+  - story: User asks about clearance action notification
+    steps:
+      - intent: clearance_action_notification
+      - action: utter_clearance_action_notification
+
+  # Stories for dorm insurance fee explanation
+  - story: User asks about dorm insurance fee
+    steps:
+      - intent: dorm_insurance_fee_explanation
+      - action: utter_dorm_insurance_fee_explanation
+
+  # Stories for receiving temporary graduation certificate
+  - story: User asks about temporary graduation certificate
+    steps:
+      - intent: receive_temporary_graduation_certificate
+      - action: utter_receive_temporary_graduation_certificate
+
+  # Stories for getting translated diploma and transcripts
+  - story: User asks how to get translated diploma
+    steps:
+      - intent: get_translated_diploma_and_transcripts
+      - action: utter_get_translated_diploma_and_transcripts
+
+  # Stories for reporting lost temporary graduation certificate
+  - story: User asks about lost temporary certificate
+    steps:
+      - intent: report_lost_temporary_graduation_certificate
+      - action: utter_report_lost_temporary_graduation_certificate
+
+  # Stories for sending transcripts to Azad University
+  - story: User asks about sending transcripts to Azad Uni
+    steps:
+      - intent: send_transcripts_to_azad_university
+      - action: utter_send_transcripts_to_azad_university
+
+  # Stories for canceling free education commitment
+  - story: User asks about canceling free education commitment
+    steps:
+      - intent: cancel_free_education_commitment
+      - action: utter_cancel_free_education_commitment
+
+  # Stories for receiving original diploma after issuance
+  - story: User asks about receiving original diploma
+    steps:
+      - intent: receive_original_diploma_after_issuance
+      - action: utter_receive_original_diploma_after_issuance
+
+  # Stories for diploma postal delivery option
+  - story: User asks about diploma postal delivery
+    steps:
+      - intent: diploma_postal_delivery_option
+      - action: utter_diploma_postal_delivery_option
+
+  # Stories for first semester course units
+  - story: User asks about first semester units
+    steps:
+      - intent: first_semester_course_units
+      - action: utter_first_semester_course_units
+
+  # Stories for first semester courses
+  - story: User asks about first semester courses
+    steps:
+      - intent: first_semester_courses
+      - action: utter_first_semester_courses
+
+  # Stories for second semester courses
+  - story: User asks about second semester courses
+    steps:
+      - intent: second_semester_courses
+      - action: utter_second_semester_courses
+
+  # Stories for second semester course units
+  - story: User asks about second semester units
+    steps:
+      - intent: second_semester_course_units
+      - action: utter_second_semester_course_units
+
+  # Stories for third semester course units
+  - story: User asks about third semester units
+    steps:
+      - intent: third_semester_course_units
+      - action: utter_third_semester_course_units
+
+  # Stories for third semester courses
+  - story: User asks about third semester courses
+    steps:
+      - intent: third_semester_courses
+      - action: utter_third_semester_courses
+
+  # Stories for fourth semester course units
+  - story: User asks about fourth semester units
+    steps:
+      - intent: fourth_semester_course_units
+      - action: utter_fourth_semester_course_units
+
+  - story: User asks about fourth semester courses
+    steps:
+      - intent: fourth_semester_courses
+      - action: utter_fourth_semester_courses
+
+  # Stories for list of elective courses
+  - story: User asks about elective courses list
+    steps:
+      - intent: list_of_elective_courses
+      - action: utter_list_of_elective_courses
+
+  # Stories for specific course prerequisites
+  - story: User asks about course prerequisites
+    steps:
+      - intent: specific_course_prerequisites
+      - action: utter_specific_course_prerequisites
+
+  # Stories for number of Islamic studies units
+  - story: User asks about Islamic studies units
+    steps:
+      - intent: number_of_islamic_studies_units
+      - action: utter_number_of_islamic_studies_units
+
+  # Stories for Islamic studies branches
+  - story: User asks about Islamic studies branches
+    steps:
+      - intent: islamic_studies_branches
+      - action: utter_islamic_studies_branches
+
+  - story: Islamic Studies Courses by Branch Query
+    steps:
+      - intent: islamic_studies_courses_by_branch
+      - action: utter_islamic_studies_courses_by_branch
+
+  - story: Internship Course Is Mandatory Query
+    steps:
+      - intent: internship_course_is_mandatory
+      - action: utter_internship_course_is_mandatory
+
+  - story: Internship Course Prerequisite Units Query
+    steps:
+      - intent: internship_course_prerequisite_units
+      - action: utter_internship_course_prerequisite_units
+
+  - story: Final Project Units Query
+    steps:
+      - intent: final_project_units
+      - action: utter_final_project_units
+
+  - story: List of Laboratory Courses Query
+    steps:
+      - intent: list_of_laboratory_courses
+      - action: utter_list_of_laboratory_courses
+
+  - story: Network and Security Courses Query
+    steps:
+      - intent: network_and_security_courses
+      - action: utter_network_and_security_courses
+
+  - story: Internet of Things Course Semester Query
+    steps:
+      - intent: internet_of_things_course_semester
+      - action: utter_internet_of_things_course_semester
+
+  - story: Artificial Intelligence Related Courses Query
+    steps:
+      - intent: artificial_intelligence_related_courses
+      - action: utter_artificial_intelligence_related_courses
+
+  - story: Mandatory Elective Courses Query
+    steps:
+      - intent: mandatory_elective_courses
+      - action: utter_mandatory_elective_courses
+
+  - story: More Than Two Elective Courses Query
+    steps:
+      - intent: more_than_two_elective_courses
+      - action: utter_more_than_two_elective_courses
+
+  - story: Software Development Courses Query
+    steps:
+      - intent: software_development_courses
+      - action: utter_software_development_courses
+
+  - story: Internship and Project Simultaneous Enrollment Query
+    steps:
+      - intent: internship_and_project_simultaneous_enrollment
+      - action: utter_internship_and_project_simultaneous_enrollment
+
+  - story: Data Science and Analysis Courses Query
+    steps:
+      - intent: data_science_and_analysis_courses
+      - action: utter_data_science_and_analysis_courses
+
+  - story: Internet of Things Course Application Query
+    steps:
+      - intent: internet_of_things_course_application
+      - action: utter_internet_of_things_course_application
+
+  - story: Islamic Studies Mandatory for All Students Query
+    steps:
+      - intent: islamic_studies_mandatory_for_all_students
+      - action: utter_islamic_studies_mandatory_for_all_students
+
+  - story: Computer Expert Info Query
+    steps:
+      - intent: computer_expert_info
+      - action: utter_computer_expert_info
+
+  - story: Farzaneh Shoghi Contact Query
+    steps:
+      - intent: Farzaneh_Shoghi_contact
+      - action: utter_Farzaneh_Shoghi_contact
+
+  - story: Invited Professors List Query
+    steps:
+      - intent: invited_professors
+      - action: utter_invited_professors
+
+  - story: Invited Professors Page Query
+    steps:
+      - intent: invited_professors_page
+      - action: utter_invited_professors_page
+
+  - story: Professors List Query
+    steps:
+      - intent: professors_list
+      - action: utter_professors_list
+
+  - story: Toktam Zoughi Email Query
+    steps:
+      - intent: Toktam_Zoughi_email
+      - action: utter_Toktam_Zoughi_email
+
+  - story: Toktam Zoughi Research Interests Query
+    steps:
+      - intent: Toktam_Zoughi_research_interests
+      - action: utter_Toktam_Zoughi_research_interests
+
+  - story: Somayeh Bakhshayee Email Query
+    steps:
+      - intent: Somayeh_Bakhshayee_email
+      - action: utter_Somayeh_Bakhshayee_email
+
+  - story: Project Guidance Query
+    steps:
+      - intent: project_guidance
+      - action: utter_project_guidance
+
+  - story: Computer Department Manager Query
+    steps:
+      - intent: computer_department_manager
+      - action: utter_computer_department_manager
+
+  - story: Shariaty Computer Website Query
+    steps:
+      - intent: shariaty_computer_website
+      - action: utter_shariaty_computer_website
+
+  - story: Research Projects Availability Query
+    steps:
+      - intent: research_projects_availability
+      - action: utter_research_projects_availability
+
+  - story: Lab Facilities Query
+    steps:
+      - intent: lab_facilities
+      - action: utter_lab_facilities
+
+  - story: Alumni Employment Success Query
+    steps:
+      - intent: alumni_employment_success
+      - action: utter_alumni_employment_success
+
+  - story: University Employment Support Query
+    steps:
+      - intent: university_employment_support
+      - action: utter_university_employment_support
+
+  - story: Project Forms Info Query
+    steps:
+      - intent: project_forms_info
+      - action: utter_project_forms_info
+
+  - story: Thesis Project Forms Query
+    steps:
+      - intent: thesis_project_forms
+      - action: utter_thesis_project_forms
+
+  - story: Internship Forms Query
+    steps:
+      - intent: internship_forms
+      - action: utter_internship_forms
+
+  - story: Thesis Project Details Query
+    steps:
+      - intent: thesis_project_details
+      - action: utter_thesis_project_details
+
+  - story: First Semester Course Selection Process Query
+    steps:
+      - intent: first_semester_course_selection_process
+      - action: utter_first_semester_course_selection_process
+
+  - story: Course Selection Method Query
+    steps:
+      - intent: course_selection_method
+      - action: utter_course_selection_method
+
+  - story: Sada System Usage Recommendation Query
+    steps:
+      - intent: sada_system_usage_recommendation
+      - action: utter_sada_system_usage_recommendation
+
+  - story: Minimum Semester Credits and Consequences Query
+    steps:
+      - intent: minimum_semester_credits_and_consequences
+      - action: utter_minimum_semester_credits_and_consequences
+
+  - story: basic emergency withdrawal conditions
+    steps:
+      - intent: emergency_withdrawal_conditions
+      - action: utter_emergency_withdrawal_conditions
+
+  - story: basic emergency withdrawal non theoretical courses
+    steps:
+      - intent: emergency_withdrawal_non_theoretical_courses
+      - action: utter_emergency_withdrawal_non_theoretical_courses
+
+  - story: basic emergency drop prerequisite corequisite courses
+    steps:
+      - intent: emergency_drop_prerequisite_corequisite_courses
+      - action: utter_emergency_drop_prerequisite_corequisite_courses
+
+  - story: basic emergency drop request outcome
+    steps:
+      - intent: emergency_drop_request_outcome
+      - action: utter_emergency_drop_request_outcome
+
+  - story: basic emergency withdrawal records
+    steps:
+      - intent: emergency_withdrawal_records
+      - action: utter_emergency_withdrawal_records
+
+  - story: basic emergency withdrawal covid policy
+    steps:
+      - intent: emergency_withdrawal_covid_policy
+      - action: utter_emergency_withdrawal_covid_policy
+
+  - story: basic guest student application finalization consequence
+    steps:
+      - intent: guest_student_application_finalization_consequence
+      - action: utter_guest_student_application_finalization_consequence
+
+  - story: basic how to request transfer
+    steps:
+      - intent: how_to_request_transfer
+      - action: utter_how_to_request_transfer
+
+  - story: basic guest student application tracking
+    steps:
+      - intent: guest_student_application_tracking
+      - action: utter_guest_student_application_tracking
+
+  - story: basic visiting request return reason
+    steps:
+      - intent: visiting_request_return_reason
+      - action: utter_visiting_request_return_reason
+
+  - story: basic guest student guidance contact
+    steps:
+      - intent: guest_student_guidance_contact
+      - action: utter_guest_student_guidance_contact
+
+  - story: basic financial issues resolution
+    steps:
+      - intent: financial_issues_resolution
+      - action: utter_financial_issues_resolution
+
+  - story: basic digital systems and hardware courses
+    steps:
+      - intent: digital_systems_and_hardware_courses
+      - action: utter_digital_systems_and_hardware_courses
+
+  - story: basic transfer request during semester
+    steps:
+      - intent: transfer_request_during_semester
+      - action: utter_transfer_request_during_semester
+
+  - story: basic lab course emergency drop eligibility
+    steps:
+      - intent: lab_course_emergency_drop_eligibility
+      - action: utter_lab_course_emergency_drop_eligibility
+
+  - story: basic emergency course withdrawal for theoretical courses
+    steps:
+      - intent: emergency_course_withdrawal_for_theoretical_courses
+      - action: utter_emergency_course_withdrawal_for_theoretical_courses
+
+  - story: basic students special cases committee
+    steps:
+      - intent: students_special_cases_committee
+      - action: utter_students_special_cases_committee
+
+  - story: basic special cases commission application consequences
+    steps:
+      - intent: special_cases_commission_application_consequences
+      - action: utter_special_cases_commission_application_consequences
+
+  - story: basic academic extension request process
+    steps:
+      - intent: academic_extension_request_process
+      - action: utter_academic_extension_request_process
+
+  - story: basic special cases commission application deadline
+    steps:
+      - intent: special_cases_commission_application_deadline
+      - action: utter_special_cases_commission_application_deadline
+
+  - story: basic sajjad special cases commission application steps
+    steps:
+      - intent: sajjad_special_cases_commission_application_steps
+      - action: utter_sajjad_special_cases_commission_application_steps
+
+  - story: basic associate degree project defense
+    steps:
+      - intent: associate_degree_project_defense
+      - action: utter_associate_degree_project_defense
+
+  - story: basic final semester project course registration
+    steps:
+      - intent: final_semester_project_course_registration
+      - action: utter_final_semester_project_course_registration
+
+  - story: basic project supervision capacity
+    steps:
+      - intent: project_supervision_capacity
+      - action: utter_project_supervision_capacity
+
+  - story: basic project title selection restriction
+    steps:
+      - intent: project_title_selection_restriction
+      - action: utter_project_title_selection_restriction
+
+  - story: basic bachelor project list location
+    steps:
+      - intent: bachelor_project_list_location
+      - action: utter_bachelor_project_list_location
+
+  - story: basic bachelor group project eligibility
+    steps:
+      - intent: bachelor_group_project_eligibility
+      - action: utter_bachelor_group_project_eligibility
+
+  - story: basic associate degree single project
+    steps:
+      - intent: associate_degree_single_project
+      - action: utter_associate_degree_single_project
+
+  - story: basic project report meeting count
+    steps:
+      - intent: project_report_meeting_count
+      - action: utter_project_report_meeting_count
+
+  - story: basic project defense extension ineligibility
+    steps:
+      - intent: project_defense_extension_ineligibility
+      - action: utter_project_defense_extension_ineligibility
+  - story: User asks for feedback
+    steps:
+      - intent: ask_feedback
+      - action: utter_ask_feedback # فقط یک اقدام برای دریافت بازخورد
+  - story: send custom message
+    steps:
+      - intent: greet
+      - action: utter_greet
+  - story: "Offensive Intent"
+    steps:
+      - intent: offensive_racist
+      - action: utter_offensive_racist
+      - intent: offensive_nationality
+      - action: utter_offensive_nationality
+      - intent: offensive_mocking
+      - action: utter_offensive_mocking
+      - intent: offensive_sexual
+      - action: utter_offensive_sexual
+      - intent: offensive_swear
+      - action: utter_offensive_swear
+      - intent: offensive_disrespect
+      - action: utter_offensive_disrespect
+      - intent: offensive_sexual_swears
+      - action: utter_offensive_sexual_swears
+      - intent: offensive_threats
+      - action: utter_offensive_threats
+      - intent: offensive_body_shaming
+      - action: utter_offensive_body_shaming
+      - intent: offensive_mental_disability
+      - action: utter_offensive_mental_disability
+      - intent: offensive_disability
+      - action: utter_offensive_disability
+      - intent: offensive_religious
+      - action: utter_offensive_religious
+      - intent: offensive_women
+      - action: utter_offensive_women
+      - intent: offensive_men
+      - action: utter_offensive_men
+      - intent: offensive_spam
+      - action: utter_offensive_spam
+      - intent: offensive_political
+      - action: utter_offensive_political
+      - intent: offensive_animal_insult
+      - action: utter_offensive_animal_insult
+      - intent: offensive_ageism
+      - action: utter_offensive_ageism
+      - intent: offensive_disgust
+      - action: utter_offensive_disgust
+  - story: user completes feedback form
+    steps:
+      - intent: ask_feedback
+      - action: feedback_form
+      - active_loop: feedback_form
+
+  - story: user finishes feedback form
+    steps:
+      - action: feedback_form
+      - active_loop: null
+      - action: action_handle_feedback

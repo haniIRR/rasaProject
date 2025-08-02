@@ -1,0 +1,525 @@
+#### This file contains tests to evaluate that your bot behaves as expected.
+#### If you want to learn more, please see the docs: https://rasa.com/docs/rasa/testing-your-assistant
+
+stories:
+  - story: basic internship application deadline
+    steps:
+      - intent: submit_internship_application_deadline
+      - action: utter_submit_internship_application_deadline
+
+  - story: basic internship course enrollment process
+    steps:
+      - intent: internship_course_enrollment_process
+      - action: utter_internship_course_enrollment_process
+
+  - story: basic after internship course enrollment
+    steps:
+      - intent: after_internship_course_enrollment
+      - action: utter_after_internship_course_enrollment
+
+  - story: basic get internship introduction letter
+    steps:
+      - intent: get_internship_introduction_letter
+      - action: utter_get_internship_introduction_letter
+
+  - story: basic track introduction letter status
+    steps:
+      - intent: track_introduction_letter_status
+      - action: utter_track_introduction_letter_status
+
+  - story: basic handle returned introduction letter request
+    steps:
+      - intent: handle_returned_introduction_letter_request
+      - action: utter_handle_returned_introduction_letter_request
+
+  - story: basic get valid introduction letter
+    steps:
+      - intent: get_valid_introduction_letter
+      - action: utter_get_valid_introduction_letter
+
+  - story: basic handle introduction letter without electronic signature
+    steps:
+      - intent: handle_introduction_letter_without_electronic_signature
+      - action: utter_handle_introduction_letter_without_electronic_signature
+
+  - story: basic present introduction letter
+    steps:
+      - intent: present_introduction_letter
+      - action: utter_present_introduction_letter
+
+  - story: basic internship period process
+    steps:
+      - intent: internship_period_process
+      - action: utter_internship_period_process
+
+  - story: basic periodic reports during internship
+    steps:
+      - intent: periodic_reports_during_internship
+      - action: utter_periodic_reports_during_internship
+
+  - story: basic submit internship report booklet
+    steps:
+      - intent: submit_internship_report_booklet
+      - action: utter_submit_internship_report_booklet
+
+  - story: basic student file transfer after grades finalized
+    steps:
+      - intent: student_file_transfer_after_grades_finalized
+      - action: utter_student_file_transfer_after_grades_finalized
+
+  - story: basic change student status to graduated
+    steps:
+      - intent: change_student_status_to_graduated
+      - action: utter_change_student_status_to_graduated
+
+  - story: basic clearance request timeline
+    steps:
+      - intent: clearance_request_timeline
+      - action: utter_clearance_request_timeline
+
+  - story: basic register graduation clearance request
+    steps:
+      - intent: register_graduation_clearance_request
+      - action: utter_register_graduation_clearance_request
+
+  - story: basic no in person clearance required
+    steps:
+      - intent: no_in_person_clearance_required
+      - action: utter_no_in_person_clearance_required
+
+  - story: basic check student debts for clearance
+    steps:
+      - intent: check_student_debts_for_clearance
+      - action: utter_check_student_debts_for_clearance
+
+  - story: basic track clearance status
+    steps:
+      - intent: track_clearance_status
+      - action: utter_track_clearance_status
+
+  - story: basic clearance action notification
+    steps:
+      - intent: clearance_action_notification
+      - action: utter_clearance_action_notification
+
+  - story: basic dorm insurance fee explanation
+    steps:
+      - intent: dorm_insurance_fee_explanation
+      - action: utter_dorm_insurance_fee_explanation
+
+  - story: basic receive temporary graduation certificate
+    steps:
+      - intent: receive_temporary_graduation_certificate
+      - action: utter_receive_temporary_graduation_certificate
+
+  - story: basic get translated diploma and transcripts
+    steps:
+      - intent: get_translated_diploma_and_transcripts
+      - action: utter_get_translated_diploma_and_transcripts
+
+  - story: basic report lost temporary graduation certificate
+    steps:
+      - intent: report_lost_temporary_graduation_certificate
+      - action: utter_report_lost_temporary_graduation_certificate
+
+  - story: basic send transcripts to azad university
+    steps:
+      - intent: send_transcripts_to_azad_university
+      - action: utter_send_transcripts_to_azad_university
+
+  - story: basic cancel free education commitment
+    steps:
+      - intent: cancel_free_education_commitment
+      - action: utter_cancel_free_education_commitment
+
+  - story: basic receive original diploma after issuance
+    steps:
+      - intent: receive_original_diploma_after_issuance
+      - action: utter_receive_original_diploma_after_issuance
+
+  - story: basic diploma postal delivery option
+    steps:
+      - intent: diploma_postal_delivery_option
+      - action: utter_diploma_postal_delivery_option
+
+  - story: basic first semester course units
+    steps:
+      - intent: first_semester_course_units
+      - action: utter_first_semester_course_units
+
+  - story: basic first semester courses
+    steps:
+      - intent: first_semester_courses
+      - action: utter_first_semester_courses
+
+  - story: basic second semester courses
+    steps:
+      - intent: second_semester_courses
+      - action: utter_second_semester_courses
+
+  - story: basic second semester course units
+    steps:
+      - intent: second_semester_course_units
+      - action: utter_second_semester_course_units
+
+  - story: basic third semester course units
+    steps:
+      - intent: third_semester_course_units
+      - action: utter_third_semester_course_units
+
+  - story: basic third semester courses
+    steps:
+      - intent: third_semester_courses
+      - action: utter_third_semester_courses
+
+  - story: basic fourth semester course units
+    steps:
+      - intent: fourth_semester_course_units
+      - action: utter_fourth_semester_course_units
+
+  - story: basic fourth semester courses
+    steps:
+      - intent: fourth_semester_courses
+      - action: utter_fourth_semester_courses
+
+  - story: basic list of elective courses
+    steps:
+      - intent: list_of_elective_courses
+      - action: utter_list_of_elective_courses
+
+  - story: basic specific course prerequisites
+    steps:
+      - intent: specific_course_prerequisites
+      - action: utter_specific_course_prerequisites
+
+  - story: basic number of islamic studies units
+    steps:
+      - intent: number_of_islamic_studies_units
+      - action: utter_number_of_islamic_studies_units
+
+  - story: basic islamic studies branches
+    steps:
+      - intent: islamic_studies_branches
+      - action: utter_islamic_studies_branches
+
+  - story: basic islamic studies courses by branch
+    steps:
+      - intent: islamic_studies_courses_by_branch
+      - action: utter_islamic_studies_courses_by_branch
+
+  - story: basic internship course is mandatory
+    steps:
+      - intent: internship_course_is_mandatory
+      - action: utter_internship_course_is_mandatory
+
+  - story: basic internship course prerequisite units
+    steps:
+      - intent: internship_course_prerequisite_units
+      - action: utter_internship_course_prerequisite_units
+
+  - story: basic final project units
+    steps:
+      - intent: final_project_units
+      - action: utter_final_project_units
+
+  - story: basic list of laboratory courses
+    steps:
+      - intent: list_of_laboratory_courses
+      - action: utter_list_of_laboratory_courses
+
+  - story: basic network and security courses
+    steps:
+      - intent: network_and_security_courses
+      - action: utter_network_and_security_courses
+
+  - story: basic internet of things course semester
+    steps:
+      - intent: internet_of_things_course_semester
+      - action: utter_internet_of_things_course_semester
+
+  - story: basic artificial intelligence related courses
+    steps:
+      - intent: artificial_intelligence_related_courses
+      - action: utter_artificial_intelligence_related_courses
+
+  - story: basic mandatory elective courses
+    steps:
+      - intent: mandatory_elective_courses
+      - action: utter_mandatory_elective_courses
+
+  - story: basic more than two elective courses
+    steps:
+      - intent: more_than_two_elective_courses
+      - action: utter_more_than_two_elective_courses
+
+  - story: basic software development courses
+    steps:
+      - intent: software_development_courses
+      - action: utter_software_development_courses
+
+  - story: basic internship and project simultaneous enrollment
+    steps:
+      - intent: internship_and_project_simultaneous_enrollment
+      - action: utter_internship_and_project_simultaneous_enrollment
+
+  - story: basic data science and analysis courses
+    steps:
+      - intent: data_science_and_analysis_courses
+      - action: utter_data_science_and_analysis_courses
+
+  - story: basic internet of things course application
+    steps:
+      - intent: internet_of_things_course_application
+      - action: utter_internet_of_things_course_application
+
+  - story: basic islamic studies mandatory for all students
+    steps:
+      - intent: islamic_studies_mandatory_for_all_students
+      - action: utter_islamic_studies_mandatory_for_all_students
+
+  - story: basic computer expert info
+    steps:
+      - intent: computer_expert_info
+      - action: utter_computer_expert_info
+
+  - story: basic Farzaneh Shoghi contact
+    steps:
+      - intent: Farzaneh_Shoghi_contact
+      - action: utter_Farzaneh_Shoghi_contact
+
+  - story: basic invited professors
+    steps:
+      - intent: invited_professors
+      - action: utter_invited_professors
+
+  - story: basic invited professors page
+    steps:
+      - intent: invited_professors_page
+      - action: utter_invited_professors_page
+
+  - story: basic professors list
+    steps:
+      - intent: professors_list
+      - action: utter_professors_list
+
+  - story: basic Toktam Zoughi email
+    steps:
+      - intent: Toktam_Zoughi_email
+      - action: utter_Toktam_Zoughi_email
+
+  - story: basic Toktam Zoughi research interests
+    steps:
+      - intent: Toktam_Zoughi_research_interests
+      - action: utter_Toktam_Zoughi_research_interests
+
+  - story: basic Somayeh Bakhshayee email
+    steps:
+      - intent: Somayeh_Bakhshayee_email
+      - action: utter_Somayeh_Bakhshayee_email
+
+  - story: basic project guidance
+    steps:
+      - intent: project_guidance
+      - action: utter_project_guidance
+
+  - story: basic computer department manager
+    steps:
+      - intent: computer_department_manager
+      - action: utter_computer_department_manager
+
+  - story: basic shariaty computer website
+    steps:
+      - intent: shariaty_computer_website
+      - action: utter_shariaty_computer_website
+
+  - story: basic research projects availability
+    steps:
+      - intent: research_projects_availability
+      - action: utter_research_projects_availability
+
+  - story: basic lab facilities
+    steps:
+      - intent: lab_facilities
+      - action: utter_lab_facilities
+
+  - story: basic alumni employment success
+    steps:
+      - intent: alumni_employment_success
+      - action: utter_alumni_employment_success
+
+  - story: basic university employment support
+    steps:
+      - intent: university_employment_support
+      - action: utter_university_employment_support
+
+  - story: basic project forms info
+    steps:
+      - intent: project_forms_info
+      - action: utter_project_forms_info
+
+  - story: basic thesis project forms
+    steps:
+      - intent: thesis_project_forms
+      - action: utter_thesis_project_forms
+
+  - story: basic internship forms
+    steps:
+      - intent: internship_forms
+      - action: utter_internship_forms
+
+  - story: basic thesis project details
+    steps:
+      - intent: thesis_project_details
+      - action: utter_thesis_project_details
+
+  - story: basic first semester course selection process
+    steps:
+      - intent: first_semester_course_selection_process
+      - action: utter_first_semester_course_selection_process
+
+  - story: basic course selection method
+    steps:
+      - intent: course_selection_method
+      - action: utter_course_selection_method
+
+  - story: basic sada system usage recommendation
+    steps:
+      - intent: sada_system_usage_recommendation
+      - action: utter_sada_system_usage_recommendation
+
+  - story: basic minimum semester credits and consequences
+    steps:
+      - intent: minimum_semester_credits_and_consequences
+      - action: utter_minimum_semester_credits_and_consequences
+
+  - story: basic maximum credit limit
+    steps:
+      - intent: maximum_credit_limit
+      - action: utter_maximum_credit_limit
+
+  - story: basic maaref courses limit
+    steps:
+      - intent: maaref_courses_limit
+      - action: utter_maaref_courses_limit
+
+  - story: basic course conflict prevention guide
+    steps:
+      - intent: course_conflict_prevention_guide
+      - action: utter_course_conflict_prevention_guide
+
+  - story: basic full capacity major courses
+    steps:
+      - intent: full_capacity_major_courses
+      - action: utter_full_capacity_major_courses
+
+  - story: basic course prerequisite conditions
+    steps:
+      - intent: course_prerequisite_conditions
+      - action: utter_course_prerequisite_conditions
+
+  - story: basic prerequisite failure consequences
+    steps:
+      - intent: prerequisite_failure_consequences
+      - action: utter_prerequisite_failure_consequences
+
+  - story: basic add drop policy
+    steps:
+      - intent: add_drop_policy
+      - action: utter_add_drop_policy
+
+  - story: basic unavailable courses in sada system
+    steps:
+      - intent: unavailable_courses_in_sada_system
+      - action: utter_unavailable_courses_in_sada_system
+
+  - story: basic unit selection confirmation time
+    steps:
+      - intent: unit_selection_confirmation_time
+      - action: utter_unit_selection_confirmation_time
+
+  - story: basic transferred students compensatory courses
+    steps:
+      - intent: transferred_students_compensatory_courses
+      - action: utter_transferred_students_compensatory_courses
+
+  - story: basic general and basic courses inquiry
+    steps:
+      - intent: general_and_basic_courses_inquiry
+      - action: utter_general_and_basic_courses_inquiry
+
+  - story: basic physical education contact person
+    steps:
+      - intent: physical_education_contact_person
+      - action: utter_physical_education_contact_person
+
+  - story: basic entrepreneurship course contact
+    steps:
+      - intent: entrepreneurship_course_contact
+      - action: utter_entrepreneurship_course_contact
+
+  - story: basic cheating exam score calculation
+    steps:
+      - intent: cheating_exam_score_calculation
+      - action: utter_cheating_exam_score_calculation
+
+  - story: basic failed course retake impact on gpa
+    steps:
+      - intent: failed_course_retake_impact_on_gpa
+      - action: utter_failed_course_retake_impact_on_gpa
+
+  - story: basic optional course retake effect
+    steps:
+      - intent: optional_course_retake_effect
+      - action: utter_optional_course_retake_effect
+
+  - story: basic day student retake fee
+    steps:
+      - intent: day_student_retake_fee
+      - action: utter_day_student_retake_fee
+
+  - story: basic academic probation definition
+    steps:
+      - intent: academic_probation_definition
+      - action: utter_academic_probation_definition
+
+  - story: basic probation last semester unit limit
+    steps:
+      - intent: probation_last_semester_unit_limit
+      - action: utter_probation_last_semester_unit_limit
+
+  - story: basic conditional student credit limit
+    steps:
+      - intent: conditional_student_credit_limit
+      - action: utter_conditional_student_credit_limit
+
+  - story: basic introduction to professor eligibility students
+    steps:
+      - intent: introduction_to_professor_eligibility_students
+      - action: utter_introduction_to_professor_eligibility_students
+
+  - story: basic course introduction to professor
+    steps:
+      - intent: course_introduction_to_professor
+      - action: utter_course_introduction_to_professor
+
+  - story: basic introduction to professor duration
+    steps:
+      - intent: introduction_to_professor_duration
+      - action: utter_introduction_to_professor_duration
+
+  # Example of a slightly more complex story (if needed in the future)
+  - story: greeting and asking about internship deadline
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: submit_internship_application_deadline
+      - action: utter_submit_internship_application_deadline
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: asking about course and then contact info
+    steps:
+      - intent: first_semester_courses
+      - action: utter_first_semester_courses
+      - intent: Farzaneh_Shoghi_contact
+      - action: utter_Farzaneh_Shoghi_contact

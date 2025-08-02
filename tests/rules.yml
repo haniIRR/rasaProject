@@ -1,0 +1,656 @@
+version: "3.1"
+
+rules:
+  - rule: Say internship application deadline
+    steps:
+      - intent: submit_internship_application_deadline
+      - action: utter_submit_internship_application_deadline
+
+  - rule: Say internship course enrollment process
+    steps:
+      - intent: internship_course_enrollment_process
+      - action: utter_internship_course_enrollment_process
+
+  - rule: Say after internship course enrollment
+    steps:
+      - intent: after_internship_course_enrollment
+      - action: utter_after_internship_course_enrollment
+
+  - rule: Say get internship introduction letter
+    steps:
+      - intent: get_internship_introduction_letter
+      - action: utter_get_internship_introduction_letter
+
+  - rule: Say track introduction letter status
+    steps:
+      - intent: track_introduction_letter_status
+      - action: utter_track_introduction_letter_status
+
+  - rule: Say handle returned introduction letter request
+    steps:
+      - intent: handle_returned_introduction_letter_request
+      - action: utter_handle_returned_introduction_letter_request
+
+  - rule: Say get valid introduction letter
+    steps:
+      - intent: get_valid_introduction_letter
+      - action: utter_get_valid_introduction_letter
+
+  - rule: Say handle introduction letter without electronic signature
+    steps:
+      - intent: handle_introduction_letter_without_electronic_signature
+      - action: utter_handle_introduction_letter_without_electronic_signature
+
+  - rule: Say present introduction letter
+    steps:
+      - intent: present_introduction_letter
+      - action: utter_present_introduction_letter
+
+  - rule: Say internship period process
+    steps:
+      - intent: internship_period_process
+      - action: utter_internship_period_process
+
+  - rule: Say periodic reports during internship
+    steps:
+      - intent: periodic_reports_during_internship
+      - action: utter_periodic_reports_during_internship
+
+  - rule: Say submit internship report booklet
+    steps:
+      - intent: submit_internship_report_booklet
+      - action: utter_submit_internship_report_booklet
+
+  - rule: Say student file transfer after grades finalized
+    steps:
+      - intent: student_file_transfer_after_grades_finalized
+      - action: utter_student_file_transfer_after_grades_finalized
+
+  - rule: Say change student status to graduated
+    steps:
+      - intent: change_student_status_to_graduated
+      - action: utter_change_student_status_to_graduated
+
+  - rule: Say clearance request timeline
+    steps:
+      - intent: clearance_request_timeline
+      - action: utter_clearance_request_timeline
+
+  - rule: Say register graduation clearance request
+    steps:
+      - intent: register_graduation_clearance_request
+      - action: utter_register_graduation_clearance_request
+
+  - rule: Say no in person clearance required
+    steps:
+      - intent: no_in_person_clearance_required
+      - action: utter_no_in_person_clearance_required
+
+  - rule: Say check student debts for clearance
+    steps:
+      - intent: check_student_debts_for_clearance
+      - action: utter_check_student_debts_for_clearance
+
+  - rule: Say track clearance status
+    steps:
+      - intent: track_clearance_status
+      - action: utter_track_clearance_status
+
+  - rule: Say clearance action notification
+    steps:
+      - intent: clearance_action_notification
+      - action: utter_clearance_action_notification
+
+  - rule: Say dorm insurance fee explanation
+    steps:
+      - intent: dorm_insurance_fee_explanation
+      - action: utter_dorm_insurance_fee_explanation
+
+  - rule: Say receive temporary graduation certificate
+    steps:
+      - intent: receive_temporary_graduation_certificate
+      - action: utter_receive_temporary_graduation_certificate
+
+  - rule: Say get translated diploma and transcripts
+    steps:
+      - intent: get_translated_diploma_and_transcripts
+      - action: utter_get_translated_diploma_and_transcripts
+
+  - rule: Say report lost temporary graduation certificate
+    steps:
+      - intent: report_lost_temporary_graduation_certificate
+      - action: utter_report_lost_temporary_graduation_certificate
+
+  - rule: Say send transcripts to azad university
+    steps:
+      - intent: send_transcripts_to_azad_university
+      - action: utter_send_transcripts_to_azad_university
+
+  - rule: Say cancel free education commitment
+    steps:
+      - intent: cancel_free_education_commitment
+      - action: utter_cancel_free_education_commitment
+
+  - rule: Say receive original diploma after issuance
+    steps:
+      - intent: receive_original_diploma_after_issuance
+      - action: utter_receive_original_diploma_after_issuance
+
+  - rule: Say diploma postal delivery option
+    steps:
+      - intent: diploma_postal_delivery_option
+      - action: utter_diploma_postal_delivery_option
+
+  - rule: Say first semester course units
+    steps:
+      - intent: first_semester_course_units
+      - action: utter_first_semester_course_units
+
+  - rule: Say first semester courses
+    steps:
+      - intent: first_semester_courses
+      - action: utter_first_semester_courses
+
+  - rule: Say second semester courses
+    steps:
+      - intent: second_semester_courses
+      - action: utter_second_semester_courses
+
+  - rule: Say second semester course units
+    steps:
+      - intent: second_semester_course_units
+      - action: utter_second_semester_course_units
+
+  - rule: Say third semester course units
+    steps:
+      - intent: third_semester_course_units
+      - action: utter_third_semester_course_units
+
+  - rule: Say third semester courses
+    steps:
+      - intent: third_semester_courses
+      - action: utter_third_semester_courses
+
+  - rule: Say fourth semester course units
+    steps:
+      - intent: fourth_semester_course_units
+      - action: utter_fourth_semester_course_units
+
+  - rule: Say fourth semester courses
+    steps:
+      - intent: fourth_semester_courses
+      - action: utter_fourth_semester_courses
+
+  - rule: Say list of elective courses
+    steps:
+      - intent: list_of_elective_courses
+      - action: utter_list_of_elective_courses
+
+  - rule: Say specific course prerequisites
+    steps:
+      - intent: specific_course_prerequisites
+      - action: utter_specific_course_prerequisites
+
+  - rule: Say number of islamic studies units
+    steps:
+      - intent: number_of_islamic_studies_units
+      - action: utter_number_of_islamic_studies_units
+
+  - rule: Say islamic studies branches
+    steps:
+      - intent: islamic_studies_branches
+      - action: utter_islamic_studies_branches
+
+  - rule: Say islamic studies courses by branch
+    steps:
+      - intent: islamic_studies_courses_by_branch
+      - action: utter_islamic_studies_courses_by_branch
+
+  - rule: Say internship course is mandatory
+    steps:
+      - intent: internship_course_is_mandatory
+      - action: utter_internship_course_is_mandatory
+
+  - rule: Say internship course prerequisite units
+    steps:
+      - intent: internship_course_prerequisite_units
+      - action: utter_internship_course_prerequisite_units
+
+  - rule: Say final project units
+    steps:
+      - intent: final_project_units
+      - action: utter_final_project_units
+
+  - rule: Say list of laboratory courses
+    steps:
+      - intent: list_of_laboratory_courses
+      - action: utter_list_of_laboratory_courses
+
+  - rule: Say network and security courses
+    steps:
+      - intent: network_and_security_courses
+      - action: utter_network_and_security_courses
+
+  - rule: Say internet of things course semester
+    steps:
+      - intent: internet_of_things_course_semester
+      - action: utter_internet_of_things_course_semester
+
+  - rule: Say artificial intelligence related courses
+    steps:
+      - intent: artificial_intelligence_related_courses
+      - action: utter_artificial_intelligence_related_courses
+
+  - rule: Say mandatory elective courses
+    steps:
+      - intent: mandatory_elective_courses
+      - action: utter_mandatory_elective_courses
+
+  - rule: Say more than two elective courses
+    steps:
+      - intent: more_than_two_elective_courses
+      - action: utter_more_than_two_elective_courses
+
+  - rule: Say software development courses
+    steps:
+      - intent: software_development_courses
+      - action: utter_software_development_courses
+
+  - rule: Say internship and project simultaneous enrollment
+    steps:
+      - intent: internship_and_project_simultaneous_enrollment
+      - action: utter_internship_and_project_simultaneous_enrollment
+
+  - rule: Say data science and analysis courses
+    steps:
+      - intent: data_science_and_analysis_courses
+      - action: utter_data_science_and_analysis_courses
+
+  - rule: Say internet of things course application
+    steps:
+      - intent: internet_of_things_course_application
+      - action: utter_internet_of_things_course_application
+
+  - rule: Say islamic studies mandatory for all students
+    steps:
+      - intent: islamic_studies_mandatory_for_all_students
+      - action: utter_islamic_studies_mandatory_for_all_students
+
+  - rule: Say computer expert info
+    steps:
+      - intent: computer_expert_info
+      - action: utter_computer_expert_info
+
+  - rule: Say Farzaneh Shoghi contact
+    steps:
+      - intent: Farzaneh_Shoghi_contact
+      - action: utter_Farzaneh_Shoghi_contact
+
+  - rule: Say invited professors
+    steps:
+      - intent: invited_professors
+      - action: utter_invited_professors
+
+  - rule: Say invited professors page
+    steps:
+      - intent: invited_professors_page
+      - action: utter_invited_professors_page
+
+  - rule: Say professors list
+    steps:
+      - intent: professors_list
+      - action: utter_professors_list
+
+  - rule: Say Toktam Zoughi email
+    steps:
+      - intent: Toktam_Zoughi_email
+      - action: utter_Toktam_Zoughi_email
+
+  - rule: Say Toktam Zoughi research interests
+    steps:
+      - intent: Toktam_Zoughi_research_interests
+      - action: utter_Toktam_Zoughi_research_interests
+
+  - rule: Say Somayeh Bakhshayee email
+    steps:
+      - intent: Somayeh_Bakhshayee_email
+      - action: utter_Somayeh_Bakhshayee_email
+
+  - rule: Say project guidance
+    steps:
+      - intent: project_guidance
+      - action: utter_project_guidance
+
+  - rule: Say computer department manager
+    steps:
+      - intent: computer_department_manager
+      - action: utter_computer_department_manager
+
+  - rule: Say shariaty computer website
+    steps:
+      - intent: shariaty_computer_website
+      - action: utter_shariaty_computer_website
+
+  - rule: Say research projects availability
+    steps:
+      - intent: research_projects_availability
+      - action: utter_research_projects_availability
+
+  - rule: Say lab facilities
+    steps:
+      - intent: lab_facilities
+      - action: utter_lab_facilities
+
+  - rule: Say alumni employment success
+    steps:
+      - intent: alumni_employment_success
+      - action: utter_alumni_employment_success
+
+  - rule: Say university employment support
+    steps:
+      - intent: university_employment_support
+      - action: utter_university_employment_support
+
+  - rule: Say project forms info
+    steps:
+      - intent: project_forms_info
+      - action: utter_project_forms_info
+
+  - rule: Say thesis project forms
+    steps:
+      - intent: thesis_project_forms
+      - action: utter_thesis_project_forms
+
+  - rule: Say internship forms
+    steps:
+      - intent: internship_forms
+      - action: utter_internship_forms
+
+  - rule: Say thesis project details
+    steps:
+      - intent: thesis_project_details
+      - action: utter_thesis_project_details
+
+  - rule: Say first semester course selection process
+    steps:
+      - intent: first_semester_course_selection_process
+      - action: utter_first_semester_course_selection_process
+
+  - rule: Say course selection method
+    steps:
+      - intent: course_selection_method
+      - action: utter_course_selection_method
+
+  - rule: Say sada system usage recommendation
+    steps:
+      - intent: sada_system_usage_recommendation
+      - action: utter_sada_system_usage_recommendation
+
+  - rule: Say minimum semester credits and consequences
+    steps:
+      - intent: minimum_semester_credits_and_consequences
+      - action: utter_minimum_semester_credits_and_consequences
+
+  - rule: Say maximum credit limit
+    steps:
+      - intent: maximum_credit_limit
+      - action: utter_maximum_credit_limit
+
+  - rule: Say maaref courses limit
+    steps:
+      - intent: maaref_courses_limit
+      - action: utter_maaref_courses_limit
+
+  - rule: Say course conflict prevention guide
+    steps:
+      - intent: course_conflict_prevention_guide
+      - action: utter_course_conflict_prevention_guide
+
+  - rule: Say full capacity major courses
+    steps:
+      - intent: full_capacity_major_courses
+      - action: utter_full_capacity_major_courses
+
+  - rule: Say course prerequisite conditions
+    steps:
+      - intent: course_prerequisite_conditions
+      - action: utter_course_prerequisite_conditions
+
+  - rule: Say prerequisite failure consequences
+    steps:
+      - intent: prerequisite_failure_consequences
+      - action: utter_prerequisite_failure_consequences
+
+  - rule: Say add drop policy
+    steps:
+      - intent: add_drop_policy
+      - action: utter_add_drop_policy
+
+  - rule: Say unavailable courses in sada system
+    steps:
+      - intent: unavailable_courses_in_sada_system
+      - action: utter_unavailable_courses_in_sada_system
+
+  - rule: Say unit selection confirmation time
+    steps:
+      - intent: unit_selection_confirmation_time
+      - action: utter_unit_selection_confirmation_time
+
+  - rule: Say transferred students compensatory courses
+    steps:
+      - intent: transferred_students_compensatory_courses
+      - action: utter_transferred_students_compensatory_courses
+
+  - rule: Say general and basic courses inquiry
+    steps:
+      - intent: general_and_basic_courses_inquiry
+      - action: utter_general_and_basic_courses_inquiry
+
+  - rule: Say physical education contact person
+    steps:
+      - intent: physical_education_contact_person
+      - action: utter_physical_education_contact_person
+
+  - rule: Say entrepreneurship course contact
+    steps:
+      - intent: entrepreneurship_course_contact
+      - action: utter_entrepreneurship_course_contact
+
+  - rule: Say cheating exam score calculation
+    steps:
+      - intent: cheating_exam_score_calculation
+      - action: utter_cheating_exam_score_calculation
+
+  - rule: Say failed course retake impact on gpa
+    steps:
+      - intent: failed_course_retake_impact_on_gpa
+      - action: utter_failed_course_retake_impact_on_gpa
+
+  - rule: Say optional course retake effect
+    steps:
+      - intent: optional_course_retake_effect
+      - action: utter_optional_course_retake_effect
+
+  - rule: Say day student retake fee
+    steps:
+      - intent: day_student_retake_fee
+      - action: utter_day_student_retake_fee
+
+  - rule: Say academic probation definition
+    steps:
+      - intent: academic_probation_definition
+      - action: utter_academic_probation_definition
+
+  - rule: Say probation last semester unit limit
+    steps:
+      - intent: probation_last_semester_unit_limit
+      - action: utter_probation_last_semester_unit_limit
+
+  - rule: Say conditional student credit limit
+    steps:
+      - intent: conditional_student_credit_limit
+      - action: utter_conditional_student_credit_limit
+
+  - rule: Say introduction to professor eligibility students
+    steps:
+      - intent: introduction_to_professor_eligibility_students
+      - action: utter_introduction_to_professor_eligibility_students
+
+  - rule: Say course introduction to professor
+    steps:
+      - intent: course_introduction_to_professor
+      - action: utter_course_introduction_to_professor
+
+  - rule: Say introduction to professor duration
+    steps:
+      - intent: introduction_to_professor_duration
+      - action: utter_introduction_to_professor_duration
+  - rule: Respond to emergency withdrawal conditions
+    steps:
+      - intent: emergency_withdrawal_conditions
+      - respond: utter_emergency_withdrawal_conditions
+
+  - rule: Respond to emergency withdrawal non theoretical courses
+    steps:
+      - intent: emergency_withdrawal_non_theoretical_courses
+      - respond: utter_emergency_withdrawal_non_theoretical_courses
+
+  - rule: Respond to emergency drop prerequisite corequisite courses
+    steps:
+      - intent: emergency_drop_prerequisite_corequisite_courses
+      - respond: utter_emergency_drop_prerequisite_corequisite_courses
+
+  - rule: Respond to emergency drop request outcome
+    steps:
+      - intent: emergency_drop_request_outcome
+      - respond: utter_emergency_drop_request_outcome
+
+  - rule: Respond to emergency withdrawal records
+    steps:
+      - intent: emergency_withdrawal_records
+      - respond: utter_emergency_withdrawal_records
+
+  - rule: Respond to emergency withdrawal covid policy
+    steps:
+      - intent: emergency_withdrawal_covid_policy
+      - respond: utter_emergency_withdrawal_covid_policy
+
+  - rule: Respond to guest student application finalization consequence
+    steps:
+      - intent: guest_student_application_finalization_consequence
+      - respond: utter_guest_student_application_finalization_consequence
+
+  - rule: Respond to how to request transfer
+    steps:
+      - intent: how_to_request_transfer
+      - respond: utter_how_to_request_transfer
+
+  - rule: Respond to guest student application tracking
+    steps:
+      - intent: guest_student_application_tracking
+      - respond: utter_guest_student_application_tracking
+
+  - rule: Respond to visiting request return reason
+    steps:
+      - intent: visiting_request_return_reason
+      - respond: utter_visiting_request_return_reason
+
+  - rule: Respond to guest student guidance contact
+    steps:
+      - intent: guest_student_guidance_contact
+      - respond: utter_guest_student_guidance_contact
+
+  - rule: Respond to financial issues resolution
+    steps:
+      - intent: financial_issues_resolution
+      - respond: utter_financial_issues_resolution
+
+  - rule: Respond to digital systems and hardware courses
+    steps:
+      - intent: digital_systems_and_hardware_courses
+      - respond: utter_digital_systems_and_hardware_courses
+
+  - rule: Respond to transfer request during semester
+    steps:
+      - intent: transfer_request_during_semester
+      - respond: utter_transfer_request_during_semester
+
+  - rule: Respond to lab course emergency drop eligibility
+    steps:
+      - intent: lab_course_emergency_drop_eligibility
+      - respond: utter_lab_course_emergency_drop_eligibility
+
+  - rule: Respond to emergency course withdrawal for theoretical courses
+    steps:
+      - intent: emergency_course_withdrawal_for_theoretical_courses
+      - respond: utter_emergency_course_withdrawal_for_theoretical_courses
+
+  - rule: Respond to students special cases committee
+    steps:
+      - intent: students_special_cases_committee
+      - respond: utter_students_special_cases_committee
+
+  - rule: Respond to special cases commission application consequences
+    steps:
+      - intent: special_cases_commission_application_consequences
+      - respond: utter_special_cases_commission_application_consequences
+
+  - rule: Respond to academic extension request process
+    steps:
+      - intent: academic_extension_request_process
+      - respond: utter_academic_extension_request_process
+
+  - rule: Respond to special cases commission application deadline
+    steps:
+      - intent: special_cases_commission_application_deadline
+      - respond: utter_special_cases_commission_application_deadline
+
+  - rule: Respond to sajjad special cases commission application steps
+    steps:
+      - intent: sajjad_special_cases_commission_application_steps
+      - respond: utter_sajjad_special_cases_commission_application_steps
+
+  - rule: Respond to associate degree project defense
+    steps:
+      - intent: associate_degree_project_defense
+      - respond: utter_associate_degree_project_defense
+
+  - rule: Respond to final semester project course registration
+    steps:
+      - intent: final_semester_project_course_registration
+      - respond: utter_final_semester_project_course_registration
+
+  - rule: Respond to project supervision capacity
+    steps:
+      - intent: project_supervision_capacity
+      - respond: utter_project_supervision_capacity
+
+  - rule: Respond to project title selection restriction
+    steps:
+      - intent: project_title_selection_restriction
+      - respond: utter_project_title_selection_restriction
+
+  - rule: Respond to bachelor project list location
+    steps:
+      - intent: bachelor_project_list_location
+      - respond: utter_bachelor_project_list_location
+
+  - rule: Respond to bachelor group project eligibility
+    steps:
+      - intent: bachelor_group_project_eligibility
+      - respond: utter_bachelor_group_project_eligibility
+
+  - rule: Respond to associate degree single project
+    steps:
+      - intent: associate_degree_single_project
+      - respond: utter_associate_degree_single_project
+
+  - rule: Respond to project report meeting count
+    steps:
+      - intent: project_report_meeting_count
+      - respond: utter_project_report_meeting_count
+
+  - rule: Respond to project defense extension ineligibility
+    steps:
+      - intent: project_defense_extension_ineligibility
+      - respond: utter_project_defense_extension_ineligibility

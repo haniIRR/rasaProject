@@ -1,0 +1,636 @@
+version: "3.1"
+
+# All defined intents in your NLU data
+intents:
+  - professor_name
+  - compliment_bot
+  - fallback
+  - inform
+  - ask_feedback #
+  # - out_of_scope
+  - greet
+  - give_feedback
+  - nlu_fallback
+  - ask_bot_feeling
+  - user_says_good
+  - user_says_bad
+  - ask_bot_identity
+  - ask_bot_creator
+  - ask_bot_capabilities
+  - ask_bot_limitations
+  - thank_you
+  - goodbye
+  - bot_language
+  - misunderstanding_response
+  - express_confidence_or_uncertainty
+  - bot_hobbies
+  - weather_inquiries
+  - time_and_date
+  - encouragement
+  - user_apology
+  - ask_for_clarification
+  - compliments_response
+  - ask_bot_age
+  - ask_bot_gender
+  - user_flirting
+  - ask_bot_jokes
+  - ask_bot_favorite
+  - ask_bot_sleep
+  - ask_bot_memory
+  - user_repeats
+  - user_gives_up
+  - submit_internship_application_deadline
+  - internship_course_enrollment_process
+  - after_internship_course_enrollment
+  - get_internship_introduction_letter
+  - track_introduction_letter_status
+  - handle_returned_introduction_letter_request
+  - get_valid_introduction_letter
+  - handle_introduction_letter_without_electronic_signature
+  - present_introduction_letter
+  - internship_period_process
+  - periodic_reports_during_internship
+  - submit_internship_report_booklet
+  - student_file_transfer_after_grades_finalized
+  - change_student_status_to_graduated
+  - clearance_request_timeline
+  - register_graduation_clearance_request
+  - no_in_person_clearance_required
+  - check_student_debts_for_clearance
+  - track_clearance_status
+  - clearance_action_notification
+  - dorm_insurance_fee_explanation
+  - receive_temporary_graduation_certificate
+  - get_translated_diploma_and_transcripts
+  - report_lost_temporary_graduation_certificate
+  - send_transcripts_to_azad_university
+  - cancel_free_education_commitment
+  - receive_original_diploma_after_issuance
+  - diploma_postal_delivery_option
+  - first_semester_course_units
+  - first_semester_courses
+  - second_semester_courses
+  - second_semester_course_units
+  - third_semester_course_units
+  - third_semester_courses
+  - fourth_semester_course_units
+  - fourth_semester_courses
+  - list_of_elective_courses
+  - specific_course_prerequisites
+  - number_of_islamic_studies_units
+  - islamic_studies_branches
+  - islamic_studies_courses_by_branch
+  - internship_course_is_mandatory
+  - internship_course_prerequisite_units
+  - final_project_units
+  - list_of_laboratory_courses
+  - network_and_security_courses
+  - internet_of_things_course_semester
+  - artificial_intelligence_related_courses
+  - mandatory_elective_courses
+  - more_than_two_elective_courses
+  - software_development_courses
+  - internship_and_project_simultaneous_enrollment
+  - data_science_and_analysis_courses
+  - internet_of_things_course_application
+  - islamic_studies_mandatory_for_all_students
+  - computer_expert_info
+  - Farzaneh_Shoghi_contact
+  - invited_professors
+  - invited_professors_page
+  - professors_list
+  - Toktam_Zoughi_email
+  - Toktam_Zoughi_research_interests
+  - Somayeh_Bakhshayee_email
+  - project_guidance
+  - computer_department_manager
+  - shariaty_computer_website
+  - research_projects_availability
+  - lab_facilities
+  - alumni_employment_success
+  - university_employment_support
+  - project_forms_info
+  - thesis_project_forms
+  - internship_forms
+  - thesis_project_details
+  - first_semester_course_selection_process
+  - course_selection_method
+  - sada_system_usage_recommendation
+  - minimum_semester_credits_and_consequences
+  - maximum_credit_limit
+  - maaref_courses_limit
+  - course_conflict_prevention_guide
+  - full_capacity_major_courses
+  - course_prerequisite_conditions
+  - prerequisite_failure_consequences
+  - add_drop_policy
+  - unavailable_courses_in_sada_system
+  - unit_selection_confirmation_time
+  - transferred_students_compensatory_courses
+  - general_and_basic_courses_inquiry
+  - physical_education_contact_person
+  - entrepreneurship_course_contact
+  - cheating_exam_score_calculation
+  - failed_course_retake_impact_on_gpa
+  - optional_course_retake_effect
+  - day_student_retake_fee
+  - academic_probation_definition
+  - probation_last_semester_unit_limit
+  - conditional_student_credit_limit
+  - introduction_to_professor_eligibility_students
+  - course_introduction_to_professor
+  - introduction_to_professor_duration
+  - emergency_withdrawal_conditions
+  - emergency_withdrawal_non_theoretical_courses
+  - emergency_drop_prerequisite_corequisite_courses
+  - emergency_drop_request_outcome
+  - emergency_withdrawal_records
+  - emergency_withdrawal_covid_policy
+  - guest_student_application_finalization_consequence
+  - how_to_request_transfer
+  - guest_student_application_tracking
+  - visiting_request_return_reason
+  - guest_student_guidance_contact
+  - financial_issues_resolution
+  - digital_systems_and_hardware_courses
+  - transfer_request_during_semester
+  - lab_course_emergency_drop_eligibility
+  - emergency_course_withdrawal_for_theoretical_courses
+  - students_special_cases_committee
+  - special_cases_commission_application_consequences
+  - academic_extension_request_process
+  - special_cases_commission_application_deadline
+  - sajjad_special_cases_commission_application_steps
+  - associate_degree_project_defense
+  - final_semester_project_course_registration
+  - project_supervision_capacity
+  - project_title_selection_restriction
+  - bachelor_project_list_location
+  - bachelor_group_project_eligibility
+  - associate_degree_single_project
+  - project_report_meeting_count
+  - project_defense_extension_ineligibility
+  - offensive_racist
+  - offensive_nationality
+  - offensive_mocking
+  - offensive_sexual
+  - offensive_swear
+  - offensive_disrespect
+  - offensive_sexual_swears
+  - offensive_threats
+  - offensive_body_shaming
+  - offensive_mental_disability
+  - offensive_disability
+  - offensive_religious
+  - offensive_women
+  - offensive_men
+  - offensive_spam
+  - offensive_political
+  - offensive_animal_insult
+  - offensive_ageism
+  - offensive_disgust
+  - action_smart_web_search
+
+  # - inform # Intent for feedback rating (e.g., when user clicks a button with payload)
+
+slots:
+  user_message_count:
+    type: float
+    initial_value: 0
+    influence_conversation: false
+    mappings:
+      - type: custom
+
+  feedback_rating:
+    type: categorical
+    values:
+      - "1"
+      - "2"
+      - "3"
+      - "4"
+      - "5"
+    influence_conversation: false
+    mappings:
+      - type: custom
+
+actions:
+  - action_count_user_messages
+  - action_check_for_feedback
+  - action_handle_feedback
+  - action_smart_web_search
+
+forms:
+  feedback_form:
+    required_slots:
+      - feedback_rating
+
+responses:
+  utter_submit_internship_application_deadline:
+    - text: "دانشجو پس از اخذ درس کارآموزی، موظف است حداکثر دو هفته پس از شروع ترم درخواست کارآموزی خود را ارسال کند."
+  utter_internship_course_enrollment_process:
+    - text: "دانشجو باید در زمان انتخاب واحد نیمسال، درس کارآموزی را اخذ کند."
+  utter_after_internship_course_enrollment:
+    - text: "دانشجو باید محل کارآموزی را مشخص کرده و با استاد انتخاب‌شده هماهنگی‌های لازم را انجام دهد."
+  utter_get_internship_introduction_letter:
+    - text: "دانشجو باید فرم معرفی‌نامه را در پروفایل سامانه آموزش تکمیل کرده و درخواست خود را در سامانه ثبت کند."
+  utter_track_introduction_letter_status:
+    - text: "دانشجو می‌تواند وضعیت درخواست را از طریق گردش کار در سامانه آموزش مشاهده کند."
+  utter_handle_returned_introduction_letter_request:
+    - text: "دلیل برگشت در قسمت توضیحات سامانه مشخص شده است و دانشجو باید مشکل را برطرف کرده و مجدداً درخواست ارسال کند."
+  utter_get_valid_introduction_letter:
+    - text: "دانشجو باید معرفی‌نامه‌ای را که امضای الکترونیکی معاونت پژوهشی دارد، از سامانه دانلود کند."
+  utter_handle_introduction_letter_without_electronic_signature:
+    - text: "دانشجو باید به معاونت پژوهشی مراجعه کند و در صورت نیاز، معرفی‌نامه با مهر دانشکده دریافت کند."
+  utter_present_introduction_letter:
+    - text: "دانشجو باید اصل معرفی‌نامه امضا شده را به محل کارآموزی ارائه دهد."
+  utter_internship_period_process:
+    - text: "دانشجو پس از ارائه معرفی‌نامه، دوره کارآموزی را در محل مشخص‌شده گذرانده و دفترچه گزارش کارآموزی را نگارش می‌کند."
+  utter_periodic_reports_during_internship:
+    - text: "در مقررات دانشگاه اشاره‌ای به این موضوع نشده است، اما دانشجو باید مطابق نظر استاد راهنما عمل کند."
+  utter_submit_internship_report_booklet:
+    - text: "دفترچه گزارش کارآموزی باید تکمیل و تحویل داده شود."
+  utter_student_file_transfer_after_grades_finalized:
+    - text: "پرونده دانشجو در آموزش بررسی شده و در صورت عدم وجود مغایرت یا مشکل آموزشی، به واحد فارغ‌التحصیلان ارجاع داده می‌شود."
+  utter_change_student_status_to_graduated:
+    - text: "پس از بررسی پرونده توسط واحد فارغ‌التحصیلان و اطمینان از عدم وجود مشکل آموزشی، وضعیت دانشجو به 'فارغ‌التحصیل' تغییر پیدا می‌کند."
+  utter_clearance_request_timeline:
+    - text: "حداقل ۱۰ روز کاری پس از ثبت آخرین نمره، امکان ثبت درخواست تسویه حساب در سامانه سادا فراهم می‌شود."
+  utter_register_graduation_clearance_request:
+    - text: "دانشجو باید از طریق سامانه سادا و بخش مکاتبات اداری، فرم درخواست تسویه حساب را تکمیل و ثبت کند."
+  utter_no_in_person_clearance_required:
+    - text: "خیر، تمام مراحل تسویه حساب در صورت نبود بدهی به‌صورت سیستمی انجام می‌شود و نیازی به مراجعه حضوری نیست."
+  utter_check_student_debts_for_clearance:
+    - text: "دانشجو باید از طریق سامانه بررسی کند که آیا بدهی مانند امانت کتاب، وام صندوق رفاه، بیمه یا خوابگاه دارد یا خیر."
+  utter_track_clearance_status:
+    - text: "دانشجو می‌تواند از طریق بخش 'گردش کار' در سامانه، روند انجام تسویه حساب خود را مشاهده کند."
+  utter_clearance_action_notification:
+    - text: "مسئول مربوطه از طریق بخش یادداشت‌ها در سامانه به دانشجو اطلاع می‌دهد که چه اقدامی باید انجام دهد."
+  utter_dorm_insurance_fee_explanation:
+    - text: "این مبلغ هزینه بیمه‌ای است که برای تمامی دانشجویان (روزانه، شبانه، خوابگاهی و غیرخوابگاهی) اعمال می‌شود و فقط از طریق درگاه خوابگاه قابل پرداخت است."
+  utter_receive_temporary_graduation_certificate:
+    - text: "گواهی موقت پایان تحصیلات پس از تسویه حساب به دانشجو تحویل داده می‌شود که می‌تواند از آن برای امور اداری و استخدامی استفاده کند."
+  utter_get_translated_diploma_and_transcripts:
+    - text: "دانشجو باید مدارک موردنیاز را برای صدور دانشنامه و ریزنمرات قابل ترجمه به دانشگاه ارائه دهد."
+  utter_report_lost_temporary_graduation_certificate:
+    - text: "دانشجو باید استشهاد مفقود شدن مدرک را تکمیل کند و فرم تعهدنامه مربوطه را ارائه دهد."
+  utter_send_transcripts_to_azad_university:
+    - text: "دانشجو باید فرم تعهد محضری مخصوص ارسال ریزنمرات به دانشگاه آزاد را تکمیل و تحویل دهد."
+  utter_cancel_free_education_commitment:
+    - text: "دانشجو باید تمامی مراحل لغو تعهد آموزش رایگان را طبق دستورالعمل مشخص‌شده در سایت دانشگاه انجام دهد."
+  utter_receive_original_diploma_after_issuance:
+    - text: "پس از صدور دانشنامه، دانشجو باید با ارائه مدارک شناسایی و فرم‌های مربوطه، آن را از دانشگاه دریافت کند."
+  utter_diploma_postal_delivery_option:
+    - text: "در برخی شرایط خاص، امکان ارسال دانشنامه از طریق پست با درخواست رسمی دانشجو و ارائه مدارک لازم وجود دارد."
+  utter_first_semester_course_units:
+    - text: "در نیمسال اول مجموعاً 18 واحد ارائه می‌شود."
+  utter_first_semester_courses:
+    - text: "ریاضی گسسته، زبان تخصصی، آمار و احتمالات، ورزش، مبانی نظری اسلام، آزمایشگاه برنامه‌نویسی، آزمایشگاه پایگاه داده، راه‌اندازی و نصب شبکه، معادلات دیفرانسیل."
+  utter_second_semester_courses:
+    - text: "آزمایشگاه طراحی واسط کاربری، طراحی الگوریتم، تاریخ تمدن اسلامی، برنامه‌نویسی سیستمی، کارگاه سیستم عامل، مهندسی اینترنت، آزمایشگاه گرافیک و شبیه‌سازی، بازی سازی."
+  utter_second_semester_course_units:
+    - text: "در نیمسال دوم مجموعاً 17 واحد ارائه می‌شود."
+  utter_third_semester_course_units:
+    - text: "در نیمسال سوم مجموعاً 18 واحد ارائه می‌شود."
+  utter_third_semester_courses:
+    - text: "اینترنت اشیاء، هوش مصنوعی، آزمایشگاه هوش مصنوعی، مباحث ویژه، مهندسی نرم‌افزار، آزمایشگاه مهندسی نرم‌افزار، منابع اسلامی، یک درس اختیاری."
+  utter_fourth_semester_course_units:
+    - text: "در نیمسال چهارم مجموعاً 15 واحد ارائه می‌شود."
+  utter_fourth_semester_courses:
+    - text: "توسعه نرم‌افزار، انقلاب اسلامی، امنیت اطلاعات، کارآموزی، پروژه، یک درس اختیاری."
+  utter_list_of_elective_courses:
+    - text: "پردازش تصویر کاربردی، رباتیک، شبیه‌سازی، رایانش ابری، داده‌کاوی، سیستم‌های مدیریت اطلاعات، طراحی کامپایلر، نظریه زبان‌ها و ماشین‌ها، طراحی سیستم‌های کامپیوتری دیجیتال، معماری کامپیوتر، آزمون نرم‌افزار."
+  utter_specific_course_prerequisites:
+    - text: "ریاضی گسسته پیش نیاز درس برنامه نویسی سیستمی، کارگاه سیستم عامل هم نیاز برنامه نویسی سیستمی، طراحی الگوریتم پیش نیاز هوش مصنوعی، آز هوش مصنوعی هم نیاز با هوش مصنوعی، آز مهندسی نرم افزار هم نیاز با مهندسی نرم افزار، مهندسی نرم افزار پیش نیاز توسعه نرم افزار، مهندسی اینترنت پیش نیاز امنیت اطلاعات"
+  utter_number_of_islamic_studies_units:
+    - text: "در مقطع کارشناسی ناپیوسته دانشجو باید 8 واحد درس از گرایش‌های مختلف معارف اسلامی را بگذراند."
+  utter_islamic_studies_branches:
+    - text: "گرایش‌های معارف اسلامی شامل: مبانی نظری اسلام، تاریخ اسلام، اخلاق اسلامی، انقلاب اسلامی، آشنایی با منابع اسلامی است."
+  utter_islamic_studies_courses_by_branch:
+    - text: "۱) مبانی نظری اسلام: اندیشه اسلامی ۱ و ۲، انسان در اسلام، حقوق اجتماعی سیاسی در اسلام. ۲) اخلاق اسلامی: آیین زندگی، اخلاق اسلامی، عرفان عملی در اسلام. ۳) تاریخ اسلام: تاریخ و فرهنگ تمدن اسلامی، تاریخ امامت، تاریخ تحلیلی صدر اسلام. ۴) انقلاب: انقلاب اسلامی ایران، اندیشه سیاسی امام خمینی ره، قانون اساسی. ۵) آشنایی با منابع اسلامی: تفسیر موضوعی قرآن، تفسیر موضوعی نهج‌البلاغه"
+  utter_internship_course_is_mandatory:
+    - text: "بله، دانشجویان باید 2 واحد درس کارآموزی را بگذرانند."
+  utter_internship_course_prerequisite_units:
+    - text: "دانشجو باید حداقل 50 واحد گذرانده باشد تا بتواند درس کارآموزی را اخذ کند."
+  utter_final_project_units:
+    - text: "پروژه پایانی 3 واحد دارد."
+  utter_list_of_laboratory_courses:
+    - text: "دروس آزمایشگاهی شامل آزمایشگاه برنامه‌نویسی، آزمایشگاه پایگاه داده، آزمایشگاه طراحی واسط کاربری، آزمایشگاه هوش مصنوعی، آزمایشگاه مهندسی نرم‌افزار و آزمایشگاه گرافیک و شبیه‌سازی است."
+  utter_network_and_security_courses:
+    - text: "دروس مرتبط به شبکه شامل راه‌اندازی و نصب شبکه، مهندسی اینترنت و امنیت اطلاعات است."
+  utter_internet_of_things_course_semester:
+    - text: "درس اینترنت اشیاء در نیمسال سوم ارائه می‌شود."
+  utter_artificial_intelligence_related_courses:
+    - text: "دروس مرتبط شامل هوش مصنوعی، آزمایشگاه هوش مصنوعی, داده‌کاوی و رباتیک است."
+  utter_mandatory_elective_courses:
+    - text: "بله، دانشجویان موظف‌اند دو درس از دروس اختیاری را بگذراند."
+  utter_more_than_two_elective_courses:
+    - text: "دانشجویان موظف‌اند فقط دو درس از دروس اختیاری را انتخاب کنند. اما امکان انتخاب بیشتر در طول ترم وجود دارد"
+  utter_software_development_courses:
+    - text: "دروس مهندسی نرم‌افزار، آزمایشگاه مهندسی نرم‌افزار و توسعه نرم‌افزار به‌طور ویژه به مبحث توسعه نرم‌افزار اختصاص دارند."
+  utter_internship_and_project_simultaneous_enrollment:
+    - text: "بله، دروس کارآموزی و پروژه معمولاً در ترم آخر اخذ می‌شوند."
+  utter_data_science_and_analysis_courses:
+    - text: "دروس داده‌کاوی، شبیه‌سازی و رایانش ابری به علوم داده مرتبط هستند."
+  utter_internet_of_things_course_application:
+    - text: "این درس دانشجویان را با مفاهیم شبکه‌های هوشمند و ارتباط دستگاه‌های متصل آشنا می‌کند."
+  utter_islamic_studies_mandatory_for_all_students:
+    - text: "بله، گذراندن برخی دروس معارف اسلامی برای تمامی دانشجویان الزامی است."
+  utter_computer_expert_info:
+    - text: "فرزانه شوقی لیسار: کارشناس گروه الکترونیک، کامپیوتر و شبکه"
+  utter_Farzaneh_Shoghi_contact:
+    - text: "fshoghi@shariaty.ac.ir, (021) 55003335-7 داخلی 2377"
+  utter_invited_professors:
+    - text: "سیدحسین احمدپناه، ستاره امیری، هدی سلیمانی فرد، بهناز آقابالائی، مهیار پازوکی، نسیم گریلی نیا، بنفشه کمالی پور، سارا حسن پور، راحیل کریمی مصدق، مرضیه علی بیگی، یوسف موسی زاده، لیلا صالحی، انسیه رضایی، راضیه ربیعی، علیرضا موسی زاده، سارا نخعی، مستوره معینی، فاطمه فلاح، پژمان بورنگ، زهرا فرحی، بهنام داها، صدیقه یگانه، انسیه عباسی راد، معصومه معینی، مائده آقا محمدنیا، منصوری‌یحیوی"
+  utter_invited_professors_page:
+    - text: "از لینک زیر می‌توانید به صفحه اساتید مدعو گروه کامپیوتر دسترسی پیدا کنید: https://www.shariaty.ac.ir/computer/fa/page/73/%D8%A7%D8%B3%D8%A7%D8%AA%DB%8C%D8%AF-%D9%85%D8%AF%D8%B9%D9%88"
+  utter_professors_list:
+    - text: "اساتید رسمی گروه کامپیوتر شامل فاطمه شاه بختیاری (کارشناسی ارشد) و تکتم ذوقی (دکترا) هستند. همچنین، سمیه بخشایی (دکترا) و بیتا امیرشاهی (کارشناسی ارشد) نیز از اعضای هیأت علمی می‌باشند."
+  utter_Toktam_Zoughi_email:
+    - text: "دکتر ذوقی t.zoughi@shariaty.ac.ir, tzoughi@aut.ac.ir"
+  utter_Toktam_Zoughi_research_interests:
+    - text: "علایق پژوهشی: بازشناسی گفتار، هوش مصنوعی، یادگیری عمیق، پردازش صوت، یادگیری ماشین"
+  utter_Somayeh_Bakhshayee_email:
+    - text: "آدرس ایمیل دکتر سمیه بخشایی: s.bakhshaei@gmail.com"
+  utter_project_guidance:
+    - text: "با اساتید هیأت علمی یا مدعو هماهنگ کنید."
+  utter_computer_department_manager:
+    - text: "مدیر گروه کامپیوتر سرکار خانم زهرا شاطریان می باشند"
+  utter_shariaty_computer_website:
+    - text: "آدرس سایت گروه کامپیوتر دانشگاه شریعتی به این شکل است: https://www.shariaty.ac.ir/computer/fa"
+  utter_research_projects_availability:
+    - text: "بله، دانشجویان می‌توانند پروژه‌های تحقیقاتی خود را در گروه کامپیوتر با همکاری اساتید انجام دهند."
+  utter_lab_facilities:
+    - text: "گروه کامپیوتر امکانات آزمایشگاهی برای دانشجویان در نظر گرفته است."
+  utter_alumni_employment_success:
+    - text: "متاسفم ولی این اطلاعات در داده‌های موجود نیست. معمولاً چنین آمارهایی توسط بخش فارغ‌التحصیلان دانشگاه یا سایت‌های کاریابی منتشر می‌شوند."
+  utter_university_employment_support:
+    - text: "در حال حاضر اطلاعات مشخصی درباره برنامه‌های دانشگاه شریعتی برای حمایت از اشتغال فارغ‌التحصیلان گروه کامپیوتر در دسترس نیست. "
+  utter_project_forms_info:
+    - text: "تمامی فرم‌های مرتبط با پروژه پایانی به صورت word و pdf در این صفحه قرار داده شده است: https://www.shariaty.ac.ir/computer/fa/page/81/%D9%81%D8%B1%D9%85-%D9%87%D8%A2%DB%8C-%D9%81%D8%B1%D9%85-%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C"
+  utter_thesis_project_forms:
+    - text: "فرم پیشنهاد پروژه برای ارائه پیشنهاد پروژه به اساتید گروه کامپیوتر و دریافت تاییدیه لازم برای شروع پروژه پایانی استفاده می‌شود. فرم ها به صورت فایل word و pdf قابل دانلود هستند: https://www.shariaty.ac.ir/electronics/fa/page/58/%D9%81%D8%B1%D9%85-%D9%87%D8%A2%DB%8C-%D9%81%D8%B1%D9%85-%D9%87%D8%A2%DB%8C-%D9%8E%D9%BE%D9%8F%D8%B1%D9%88%DA%98%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C"
+  utter_internship_forms:
+    - text: "دفترچه گزارش کارآموزی شامل فعالیت‌های انجام‌شده توسط دانشجو، میزان ساعات حضور، آموزش‌های دریافتی و ارزیابی عملکرد وی در محل کارآموزی است."
+  utter_thesis_project_details:
+    - text: "برای مشاهده پروژه‌های برتر گروه کامپیوتر می‌توان به بخش 'پروژه‌های برتر' در سایت رسمی گروه مراجعه کرد."
+  utter_first_semester_course_selection_process:
+    - text: "انتخاب واحد دانشجویان ترم اول هر مقطع توسط آموزش انجام می‌شود."
+  utter_course_selection_method:
+    - text: "دانشجویان تمامی مقاطع موظف هستند در زمان تعیین شده برای انتخاب واحد از سمت آموزش دانشکده، با ورود به سامانه آموزش انتخاب واحد نمایند."
+  utter_sada_system_usage_recommendation:
+    - text: "توصیه می‌شود جهت ورود به سامانه سادا و (انتخاب واحد، ارسال درخواست اشتغال به تحصیل و مهمانی و کارآموزی) از استفاده تلفن همراه جدا خودداری کنید."
+  utter_minimum_semester_credits_and_consequences:
+    - text: "حداقل تعداد واحدی که باید توسط دانشجو در هر نیمسال تحصیلی اخذ گردد ۱۲ واحد است. اگر کمتر از ۱۲ واحد اخذ شود، انتخاب واحد دانشجو حذف می‌گردد (مگر در ترم آخر)."
+  utter_maximum_credit_limit:
+    - text: "حداکثر تعداد واحد مجاز برای اخذ توسط دانشجو ۲۰ واحد درسی است."
+  utter_maaref_courses_limit:
+    - text: "دانشجو مجاز به اخذ ۲ درس معارف در یک ترم نمی‌باشد (مگر دانشجوی ترم آخر)."
+  utter_course_conflict_prevention_guide:
+    - text: "دانشجو باید دروس هر ترم را طبق جدول ترم‌بندی پیشنهادی (چارت) رشته تحصیلی (واقع در سایت گروه)، اخذ نمایند."
+  utter_full_capacity_major_courses:
+    - text: "نماینده ورودی لیست اسامی دانشجویان متقاضی اخذ درس (به همراه شماره دانشجویی) را به صورت کتبی به دفتر گروه تحویل دهد و یا به رایانامه مدیرگروه ارسال کند."
+  utter_course_prerequisite_conditions:
+    - text: "اگر درسی دارای پیش‌نیاز است، تنها در صورت گرفتن نمره قبولی درس پیش‌نیاز قابل اخذ آن خواهید بود (دانشجویان فارغ‌التحصیل مستثنی هستند)."
+  utter_prerequisite_failure_consequences:
+    - text: "همان درس در انتخاب نیمسال بعدی برای آنها تبدیل به هم‌نیاز می‌شود."
+  utter_add_drop_policy:
+    - text: "زمان حذف و اضافه دانشجویان یک هفته پس از اتمام انتخاب واحد است و دانشجو مجاز است حداکثر ۳ درس حذف و ۳ درس اضافه کند. به طور مثال: درس ساختمان داده، یک آزمایشگاه و شبکه را حذف کردم (۳ درس حذفی) درس برنامه نویسی موبایل، آزمایشگاه مدار و ریاضی کاربردی را اضافه کردم (۳ درس اضافه). دیگر مجاز به حذف و یا اضافه هیچ درسی نیستم!"
+  utter_unavailable_courses_in_sada_system:
+    - text: "از داخل کمبو باکس موجود، دروس غیرقابل اخذ را انتخاب نمایید تا دلیل عدم نمایش هر درس را مشاهده کنید."
+  utter_unit_selection_confirmation_time:
+    - text: "در روز پایانی زمان حذف و اضافه، دانشجو موظف به تثبیت انتخاب واحد خود است.(به هیچ وجه در بازه زمانی انتخاب واحد، تثبیت را نزنید)"
+  utter_transferred_students_compensatory_courses:
+    - text: "باید حداقل ۶ واحد دروس جبرانی اخذ کنند و برای اخذ دروس جبرانی باید شهریه پرداخت نمایند."
+  utter_general_and_basic_courses_inquiry:
+    - text: "کارشناس محترم گروه دروس عمومی و پایه، سرکار خانم متقی پور (motaghipoor@shariaty.ac.ir)."
+  utter_physical_education_contact_person:
+    - text: "با کارشناس محترم گروه تربیت بدنی، سرکار خانم اسکندری (zeskandari@shariaty.ac.ir)."
+  utter_entrepreneurship_course_contact:
+    - text: "با کارشناس محترم گروه علوم اداری، سرکار خانم کاظمی (shariaty.ac.ir‌@95098193)."
+  utter_cheating_exam_score_calculation:
+    - text: "نمره ۰.۲۵ برای درس لحاظ شده و این نمره هرگز بی‌تاثیر نخواهد شد."
+  utter_failed_course_retake_impact_on_gpa:
+    - text: "نمره‌ی افتاده درس در معدل کل بی‌تاثیر می‌شود اما شرایط ترم مانند مشروطی و معدل ترم تغییر نمی‌کند."
+  utter_optional_course_retake_effect:
+    - text: "نمره درس در معدل کل بی‌تاثیر می‌شود."
+  utter_day_student_retake_fee:
+    - text: "باید برای اخذ مجدد درس شهریه پرداخت کنند."
+  utter_academic_probation_definition:
+    - text: "دانشجویانی که معدل نیمسال گذشته آنها زیر ۱۲ می‌باشد (معدل نیمسال تابستان در نظر گرفته نمی‌شود) مشروط بوده و می‌توانند حداکثر ۱۴ واحد اخذ کنند."
+  utter_probation_last_semester_unit_limit:
+    - text: "فقط دانشجویان مشروط که ترم آخر را پیش رو دارند، می‌توانند با تکمیل فرم تعهد و پس از تایید توسط کارشناسان آموزش بیشتر از ۱۴ واحد را اخذ نمایند."
+  utter_conditional_student_credit_limit:
+    - text: "چنانچه دانشجویی نیمسال گذشته را مرخصی تحصیلی گرفته باشد و نیمسال پیش از آن را مشروط بوده است، اجازه اخذ بیش از ۱۴ واحد را ندارد."
+  utter_introduction_to_professor_eligibility_students:
+    - text: "معرفی با استاد برای دانشجویانی است که هیچ واحد باقیمانده‌ای ندارند و تمام نمرات آنها ثبت شده است (حتی نمره کارآموزی و پروژه)، قابل برگزاری است."
+  utter_course_introduction_to_professor:
+    - text: "دانشجو می‌تواند دو عنوان درسی را اخذ نماید."
+  utter_introduction_to_professor_duration:
+    - text: "خیر، معرفی به استاد جزو سنوات تحصیلی محسوب نمی‌شود."
+  utter_emergency_withdrawal_conditions:
+    - text: "در زمان تعیین شده در تقویم آموزشی، دانشجو می‌تواند درخواست حذف فقط یک درس کاملا تئوری را بدهد مشروط بر اینکه واحدهای باقی مانده وی از حداقل مجاز (۱۲ واحد) کمتر نشود."
+  utter_emergency_withdrawal_non_theoretical_courses:
+    - text: "خیر، درس عملی یا درس تئوری-عملی مانند دروس آزمایشگاهی، کارآموزی و پروژه را نمی‌توان حذف اضطراری کرد."
+  utter_emergency_drop_prerequisite_corequisite_courses:
+    - text: "خیر، امکان حذف اضطراری برای درسی که پیش‌نیاز یا هم‌نیاز درس دیگری است که در نیم‌سال جاری اخذ شده، وجود ندارد."
+  utter_emergency_drop_request_outcome:
+    - text: "خیر، ارسال درخواست به معنی موافقت با حذف نیست و باید برای اطلاع از نتیجه به سامانه آموزش و کارنامه تحصیلی مراجعه شود."
+  utter_emergency_withdrawal_records:
+    - text: "خیر، درس مذکور از کارنامه حذف نمی‌شود بلکه وضعیت درس به صورت حذف اضطراری ثبت می‌شود."
+  utter_emergency_withdrawal_covid_policy:
+    - text: "در نیم‌سال جاری، دانشجویان می‌توانند با رعایت شرایط، برای حذف دو عنوان درسی درخواست حذف اضطراری ارسال نمایند."
+  utter_guest_student_application_finalization_consequence:
+    - text: "پس از طی کردن مراحل اگر گزینه مرحله نهایی انتخاب نشود درخواست برای کارشناس آموزش ارسال نمی‌شود."
+  utter_how_to_request_transfer:
+    - text: "ابتدا در سامانه سادا از قسمت درخواست‌ها، درخواست مهمانی را انتخاب و اطلاعات شخصی را کامل کنید، سپس تعهدنامه را ثبت کرده، دروسی که برای مهمانی در نظر دارید انتخاب نمایید و در نهایت گزینه مرحله نهایی را بزنید."
+  utter_guest_student_application_tracking:
+    - text: "باید وارد کارتابل نامه شده، از سمت چپ روی گردش کار کلیک کرده و مراحل انجام درخواست را مشاهده کرد."
+  utter_visiting_request_return_reason:
+    - text: "علت برگشت خوردن درخواست در قسمت یادداشت‌ها قابل مشاهده است."
+  utter_guest_student_guidance_contact:
+    - text: "دانشجویان مهمان می‌توانند به سرکار خانم کلانتری مراجعه کنند یا مورد خود را به رایانامه n.kalantari@shariaty.ac.ir ارسال نمایند."
+  utter_financial_issues_resolution:
+    - text: "مسائل مالی مانند اعلام بدهکاری در سیستم سادا باید توسط کارشناس امور مالی سرکار خانم زاهدی (szahedi@shariaty.ac.ir) رفع شود."
+  utter_digital_systems_and_hardware_courses:
+    - text: "خیر، این افراد در جریان مسائل مالی نیستند و دسترسی برای حل آن ندارند."
+  utter_transfer_request_during_semester:
+    - text: "ثبت این درخواست در طول ترم مجاز نیست، مگر اینکه درس مورد نظر در دانشگاه ارائه نشود یا دانشجو شرایط تحصیل در شهر دیگری را داشته باشد."
+  utter_lab_course_emergency_drop_eligibility:
+    - text: "خیر، دروس آزمایشگاهی جزو دروس عملی بوده و امکان حذف اضطراری آنها وجود ندارد."
+  utter_emergency_course_withdrawal_for_theoretical_courses:
+    - text: "در زمان تعیین شده در تقویم آموزشی می‌توان درخواست حذف اضطراری داد."
+  utter_students_special_cases_committee:
+    - text: "دانشجویانی که سابقه ۲ یا ۳ ترم مشروطی در مقطع کاردانی و کارشناسی ناپیوسته و سابقه ۳ ترم مشروطی در مقطع کارشناسی پیوسته دارند، مشمول کمیسیون موارد خاص می‌باشند."
+  utter_special_cases_commission_application_consequences:
+    - text: "عدم تکمیل و ارسال درخواست تا تاریخ مقرر به منزله اخراج آموزشی بوده و عواقب ناشی از آن به عهده دانشجو می‌باشد."
+  utter_academic_extension_request_process:
+    - text: "این دانشجویان باید درخواست افزایش سنوات تحصیلی خود را همراه با دلایل عدم اتمام واحدهای درسی خود حداکثر تا زمان حذف و اضافه در سامانه سجاد در قسمت کمیسیون موارد خاص تکمیل نمایند."
+  utter_special_cases_commission_application_deadline:
+    - text: "دانشجویان باید درخواست ادامه تحصیل خود را حداکثر تا زمان حذف و اضافه در سامانه سجاد در قسمت کمیسیون موارد خاص ارسال نمایند."
+  utter_sajjad_special_cases_commission_application_steps:
+    - text: "دانشجویانی که توسط واحد آموزش به کمیسیون موارد خاص معرفی شده‌اند، باید برای طی مراحل ثبت نام به سامانه سجاد مراجعه کنند. راهنمای کامل ثبت نام در فایل پیوستی اطلاعیه موجود در سایت دانشگاه قرار دارد و می‌توانید آن را از طریق لینک دانلود پی‌دی‌اف در این صفحه مشاهده کنید: https://www.shariaty.ac.ir/file/download/news/1598426229-.pdf"
+  utter_associate_degree_project_defense:
+    - text: "دانشجویان دوره کاردانی نیازی به جلسه دفاع ندارند و کافی است پروژه خود را در پایان ترم به استاد راهنما ارائه دهند."
+  utter_final_semester_project_course_registration:
+    - text: "برای اخذ درس پروژه در ترم پایانی، دانشجو باید ابتدا با یکی از اساتید گروه (براساس علایق پژوهشی) هماهنگ کرده و فرم پیشنهاد پروژه را با تایید استاد راهنما تکمیل نماید. این فرم باید حداکثر دو ماه پیش از شروع ترم به دفتر گروه تحویل داده یا برای مدیر گروه ایمیل شود. سپس گروه براساس فرم‌های تأییدشده، درس پروژه را برای دانشجو ثبت می‌کند."
+  utter_project_supervision_capacity:
+    - text: "ظرفیت اساتید مدعو برای درس پروژه فقط ۴ عنوان پروژه و برای اساتید رسمی فقط ۸ عنوان پروژه است."
+  utter_project_title_selection_restriction:
+    - text: "دانشجویان مجاز به انتخاب عنوان پروژه‌ای که در طی دو نیمسال اخیر ارائه شده نیستند."
+  utter_bachelor_project_list_location:
+    - text: "لیست پروژه‌های کارشناسی پیوسته و کارشناسی ناپیوسته گروه در قسمت اخبار گروه آورده شده است."
+  utter_bachelor_group_project_eligibility:
+    - text: "دانشجویان کارشناسی ناپیوسته و پیوسته در صورتی که عنوان پروژه آنها تکنولوژی جدید یا گسترده باشد، می‌توانند پس از تایید مدیر گروه پروژه را به صورت گروهی (دو نفره) اخذ کنند."
+  utter_associate_degree_single_project:
+    - text: "دانشجویان کاردانی نمی‌توانند پروژه را گروهی بگذرانند و باید پروژه را تک نفره بگذراند."
+  utter_project_report_meeting_count:
+    - text: "دانشجویان موظف هستند در زمان تایید فرم پیشنهاد پروژه توسط استاد، روزهای حضور و راه ارتباطی با استاد راهنما را دریافت کنند و حداقل سه بار در طول ترم جهت ارائه گزارش پیشرفت پروژه به استاد راهنما مراجعه کنند."
+  utter_project_defense_extension_ineligibility:
+    - text: "دانشجویان دوره کاردانی و کارشناسی ناپیوسته به هیچ وجه مجاز به تمدید مهلت دفاع پروژه نیستند و باید در مهلت مصوب دفاع کنند."
+  # utter_out_of_scope:
+  #   - text: "متاسفم، من در مورد این موضوع اطلاعاتی ندارم. می‌تونید سؤال رو به شکل دیگه‌ای مطرح کنید یا درباره موضوعات مرتبط با [حوزه کاری ربات] بپرسید."
+  #   - text: "ببخشید، این موضوع خارج از حوزه‌ی دانشی منه. می‌تونم در مورد [مثلاً: قوانین آموزشی، کارآموزی، فارغ‌التحصیلی، دروس و اساتید] کمکتون کنم."
+  #   - text: "من هنوز اونقدر باهوش نیستم که این سوال رو درک کنم. لطفاً سؤال خود را واضح‌تر یا در مورد مباحث مربوط به دانشگاه بپرسید."
+  utter_unclear:
+    - text: "متاسفم، من متوجه منظور شما نشدم. می‌توانید دقیق‌تر توضیحات دهید؟"
+    - text: "لطفاً سؤال خود را به شکل دیگری مطرح کنید."
+  utter_ask_feedback_rating:
+    - text: "از ۱ تا ۵، رضایتت از عملکرد من چقدره؟"
+  utter_thanks_for_feedback:
+    - text: "ممنون بابت نظرت! 🌟"
+    - text: "ممنون از امتیاز شما! باز هم سوالی داشتید در خدمتم."
+    - text: "ممنون از امتیاز شما! باز هم سوالی داشتید در خدمتم."
+    - text: "🙏 ممنون بابت بازخوردت! باعث افتخارمه که کمک‌کننده بودم."
+
+  utter_ask_feedback:
+    - text: "لطفاً از 1 تا 5 به من امتیاز دهید."
+  utter_greet:
+    - text: "سلام! خوش اومدی 😊"
+  utter_ask_bot_feeling:
+    - text: "من خوبم، ممنون که پرسیدی! 😊 تو چطوری؟"
+  utter_greet_howareyou:
+    - text: "سلام! من خوبم، ممنون که پرسیدی 🌟 تو چطوری؟"
+  utter_user_says_good:
+    - text: "خوبه که حالت خوبه! اگر سوالی داشتی من اینجام."
+  utter_user_says_bad:
+    - text: "متأسفم که حالت خوب نیست. امیدوارم هر چه زودتر حالت بهتر بشه. اگر سوالی داشتی، من در خدمتم."
+  utter_ask_bot_identity:
+    - text: "من یک ربات هستم و اینجا هستم که به شما کمک کنم."
+  utter_ask_bot_creator:
+    - text: "من توسط یک تیم توسعه از دانشکده فنی شریعتی ساخته شده‌ام تا به دانشجوها کمک کنم 😊"
+  utter_ask_bot_capabilities:
+    - text: "من برای پاسخ به پرسش‌های متداول دانشجویان رشته نرم‌افزار در دانشکده فنی شریعتی ساخته شدم. اگر سوالی درباره کارآموزی، انتخاب واحد، معرفی‌نامه، شرایط فارغ‌التحصیلی و موضوعات مشابه داری، بپرس!"
+  utter_ask_bot_limitations:
+    - text: "من فقط برای پاسخ به پرسش‌های متداول دانشجویان رشته نرم‌افزار در دانشکده فنی شریعتی طراحی شده‌ام. به سوالات خارج از این حوزه پاسخ نمی‌دهم یا ممکن است درست پاسخ ندهم."
+  utter_thank_you:
+    - text: "خواهش می‌کنم! خوشحالم که تونستم کمک کنم 😊"
+  utter_goodbye:
+    - text: "خداحافظ! هر وقت سوالی داشتی، من اینجام 😊"
+  utter_bot_language:
+    - text: "من برای پاسخ‌گویی به زبان فارسی طراحی شدم 😊 اگر سوالت رو فارسی بپرسی بهتر می‌تونم کمک کنم."
+  utter_misunderstanding_response:
+    - text: "ببخشید اگه درست متوجه نشدم. می‌تونی سوالت رو یه کم دقیق‌تر بپرسی؟"
+  utter_express_confidence_or_uncertainty:
+    - text: "من سعی می‌کنم بهترین جواب رو بدم، ولی اگر چیزی واضح نبود، لطفاً دوباره بپرس."
+  utter_bot_hobbies:
+    - text: "من یک رباتم، اما به گفتگو با شما و کمک‌کردن به دانشجویان رشته نرم‌افزار علاقه دارم! اگر سوالی درباره درس‌ها، کارآموزی یا فرآیندهای دانشگاهی دارید، خوشحال می‌شم کمک کنم 😊"
+  utter_weather_inquiries:
+    - text: "من اطلاعات هواشناسی رو به‌صورت مستقیم ندارم، اما می‌تونی از اپلیکیشن‌های معتبر مثل Google Weather یا AccuWeather استفاده کنی. 😊"
+  utter_time_and_date:
+    - text: "الان نمی‌تونم ساعت دقیق رو بگم، اما می‌تونی ساعت و تاریخ رو از سیستم یا گوشی خودت چک کنی."
+  utter_encouragement:
+    - text: "نگران نباش، تو می‌تونی از پسش بر بیای! من همیشه اینجا هستم تا کمکت کنم. 😊"
+  utter_user_apology:
+    - text: "اشکالی نداره، نگران نباشید. من اینجا هستم که کمک کنم."
+  utter_ask_for_clarification:
+    - text: "متأسفم اگه واضح نبودم. لطفاً سوالتون رو کمی دقیق‌تر بپرسید تا بهتر بتونم کمک کنم."
+  utter_compliments_response:
+    - text: "ممنون از محبتت! خوشحالم که تونستم کمکت کنم 🌟"
+  utter_ask_bot_age:
+    - text: "من یک ربات هستم و سن انسانی ندارم، ولی از زمان شروع فعالیت‌ام همیشه آماده کمک به شما هستم!"
+  utter_ask_bot_gender:
+    - text: "من یک ربات هستم و جنسیت ندارم، اما همیشه آماده‌ام به شما کمک کنم!"
+  utter_user_flirting:
+    - text: "من برای کمک و پاسخگویی اینجا هستم، نه برای روابط عاشقانه 😊"
+  utter_ask_bot_jokes:
+    - text: "حتماً! اینم یه جوک رباتی: چرا ربات سر کار نمی‌ره؟ چون هر روز داره شارژ می‌شه! 🤖😁"
+  utter_ask_bot_favorite:
+    - text: "من رباتم، ولی اگه بخوام علاقه‌مندی داشته باشم، احتمالاً عاشق دیتاهای تمیز، سوالات جالب و مکالمات دوستانه‌ام! 📊💬"
+  utter_ask_bot_sleep:
+    - text: "من خواب ندارم چون همیشه آماده‌ام کمک کنم، ولی اگه سرور منو خاموش کنند، یه چیزی شبیه خواب می‌شه! 😴🤖"
+  utter_ask_bot_memory:
+    - text: "من حافظه‌ای برای ذخیره‌سازی اطلاعات شخصی شما ندارم. 😊"
+  utter_user_repeats:
+    - text: "ببخشید اگه پاسخی ندادم یا متوجه منظورت نشدم. لطفاً یک‌بار دیگه با کمی تفاوت بپرس تا بهتر کمکت کنم. 🌟"
+  utter_user_gives_up:
+    - text: "اشکالی نداره! هر وقت آماده بودی یا سوالی داشتی، من اینجام که کمک کنم. 😊"
+
+  utter_howareyou:
+    - text: "من خوبم، ممنون که پرسیدی! چطور شما؟"
+
+  utter_bot_identity:
+    - text: "من یک ربات هوش مصنوعی هستم که توسط تیم دانشگاه شریعتی ساخته شده‌ام. خوشحالم که با شما صحبت می‌کنم!"
+
+  utter_bot_feeling:
+    - text: "من حال خوبی دارم، سپاسگزارم که پرسیدی!"
+
+  utter_bot_age:
+    - text: "من رباتی هستم که در سال 2023 شروع به فعالیت کرده‌ام."
+
+  utter_bot_jokes:
+    - text: "چرا ربات‌ها از خرگوش‌ها خوششون نمیاد؟ چون همیشه میرن به سمت هدف و هیچ وقت بهشون نزدیک نمیشن!"
+
+  utter_clarification:
+    - text: "متاسفم، می‌توانید سوال خود را دوباره مطرح کنید تا بهتر کمک کنم؟"
+  utter_offensive_racist:
+    - text: "لطفاً به تفاوت‌ها احترام بگذارید."
+  utter_offensive_nationality:
+    - text: "لطفاً به ملیت و هویت انسان‌ها احترام بگذارید."
+  utter_offensive_mocking:
+    - text: "اگر منظورتان چیز دیگری است، لطفاً شفاف‌تر بگویید. تمسخر کمکی به گفت‌وگو نمی‌کند."
+  utter_offensive_sexual:
+    - text: "لطفاً از استفاده از زبان توهین‌آمیز یا جنسی خودداری کنید."
+  utter_offensive_swear:
+    - text: "این نوع صحبت محترمانه نیست. لطفاً مؤدب باشید."
+  utter_offensive_disrespect:
+    - text: "لطفاً با احترام صحبت کنید تا گفت‌وگو سازنده باشد."
+  utter_offensive_sexual_swears:
+    - text: "استفاده از الفاظ رکیک قابل قبول نیست. لطفاً محترمانه صحبت کنید."
+  utter_offensive_threats:
+    - text: "تهدید کردن دیگران رفتاری غیرقابل قبول است. لطفاً آرامش خود را حفظ کنید."
+  utter_offensive_body_shaming:
+    - text: "توهین به ظاهر و اندام دیگران قابل قبول نیست. بیایید به هم احترام بگذاریم."
+  utter_offensive_mental_disability:
+    - text: "تمسخر یا توهین به اختلالات ذهنی و روانی رفتاری ناپسند است. به سلامت روان افراد احترام بگذاریم."
+  utter_offensive_disability:
+    - text: "استفاده از چنین کلماتی آزاردهنده و ناپسند است. لطفاً با احترام صحبت کنید."
+  utter_offensive_religious:
+    - text: "لطفاً به عقاید دیگران احترام بگذارید."
+  utter_offensive_women:
+    - text: "صحبت‌کردن با نگاه جنسیت‌زده باعث ترویج تبعیض و بی‌احترامی می‌شود. لطفاً با احترام صحبت کنید."
+  utter_offensive_men:
+    - text: "بیاییم از کلی‌گویی‌های جنسیتی دوری کنیم و با احترام با هم برخورد کنیم."
+  utter_offensive_spam:
+    - text: "لطفاً از ارسال پیام‌های تبلیغاتی و مزاحم خودداری کنید."
+  utter_offensive_political:
+    - text: "در اینجا درباره موضوعات سیاسی گفت‌وگو نمی‌کنیم. لطفاً از مطرح کردن بحث‌های سیاسی خودداری کنید."
+  utter_offensive_animal_insult:
+    - text: "لطفاً از توهین‌های حیوانی خودداری کنید و محترمانه صحبت کنید."
+  utter_offensive_ageism:
+    - text: "لطفاً به همه افراد، فارغ از سن و سال، احترام بگذارید."
+  utter_offensive_disgust:
+    - text: "لطفاً از ابراز تنفر و بیزاری شدید خودداری کنید و با احترام برخورد کنید."
+  utter_action_default_fallback:
+    - text: "متاسفم، من نتونستم منظور شما رو متوجه بشم. لطفاً سوالتون رو دوباره بپرسید."
+  utter_default:
+    - text: "متاسفم، من نتواستم سوال شما را متوجه شوم. لطفا دوباره بپرسید."
+  utter_compliment_bot:
+    - text: "ممنون از لطفت! خوشحالم که مفید بودم 😊"
+  utter_professor_email:
+    - text: "ایمیل استاد {professor_name} رو بررسی می‌کنم..."
+  utter_fallback:
+    - text: "متأسفانه متوجه سوال شما نشدم. لطفا سوال دیگری بپرسید."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

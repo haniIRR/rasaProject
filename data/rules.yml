@@ -1,0 +1,776 @@
+version: "3.1"
+
+rules:
+  - rule: Use web search after fallback
+    steps:
+      - intent: nlu_fallback
+      - action: action_smart_web_search
+  # - rule: Fallback to smart search
+  #   steps:
+  #     - intent: nlu_fallback
+  #     - action: action_smart_web_search
+
+  - rule: respond to compliment
+    steps:
+      - intent: compliment_bot
+      - action: utter_compliment_bot
+
+  - rule: Submit feedback form
+    condition:
+      - active_loop: feedback_form
+    steps:
+      - action: feedback_form
+      - active_loop: null
+      - action: action_handle_feedback
+
+  # - rule: "Fallback rule"
+  #   steps:
+  #     - intent: nlu_fallback
+  #     - action: utter_unclear
+  - rule: user greets the bot
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: user asks how the bot is
+    steps:
+      - intent: ask_bot_feeling
+      - action: utter_bot_feeling
+
+  - rule: user asks about the bot's identity
+    steps:
+      - intent: ask_bot_identity
+      - action: utter_bot_identity
+
+  - rule: user asks for a joke
+    steps:
+      - intent: ask_bot_jokes
+      - action: utter_bot_jokes
+
+  - rule: user asks for encouragement
+    steps:
+      - intent: encouragement
+      - action: utter_encouragement
+
+  - rule: user asks for clarification
+    steps:
+      - intent: ask_for_clarification
+      - action: utter_clarification
+
+  - rule: user says goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Activate form for submitting internship application deadline
+    steps:
+      - intent: submit_internship_application_deadline
+      - action: utter_submit_internship_application_deadline
+
+  - rule: Activate form for internship course enrollment process
+    steps:
+      - intent: internship_course_enrollment_process
+      - action: utter_internship_course_enrollment_process
+
+  - rule: Activate form for after internship course enrollment
+    steps:
+      - intent: after_internship_course_enrollment
+      - action: utter_after_internship_course_enrollment
+
+  - rule: Activate form for getting internship introduction letter
+    steps:
+      - intent: get_internship_introduction_letter
+      - action: utter_get_internship_introduction_letter
+
+  - rule: Activate form for tracking introduction letter status
+    steps:
+      - intent: track_introduction_letter_status
+      - action: utter_track_introduction_letter_status
+
+  - rule: Activate form for handling returned introduction letter request
+    steps:
+      - intent: handle_returned_introduction_letter_request
+      - action: utter_handle_returned_introduction_letter_request
+
+  - rule: Activate form for getting valid introduction letter
+    steps:
+      - intent: get_valid_introduction_letter
+      - action: utter_get_valid_introduction_letter
+
+  - rule: Activate form for handling introduction letter without electronic signature
+    steps:
+      - intent: handle_introduction_letter_without_electronic_signature
+      - action: utter_handle_introduction_letter_without_electronic_signature
+
+  - rule: Activate form for presenting introduction letter
+    steps:
+      - intent: present_introduction_letter
+      - action: utter_present_introduction_letter
+
+  - rule: Activate form for internship period process
+    steps:
+      - intent: internship_period_process
+      - action: utter_internship_period_process
+
+  - rule: Activate form for periodic reports during internship
+    steps:
+      - intent: periodic_reports_during_internship
+      - action: utter_periodic_reports_during_internship
+
+  - rule: Activate form for submitting internship report booklet
+    steps:
+      - intent: submit_internship_report_booklet
+      - action: utter_submit_internship_report_booklet
+
+  - rule: Activate form for student file transfer after grades finalized
+    steps:
+      - intent: student_file_transfer_after_grades_finalized
+      - action: utter_student_file_transfer_after_grades_finalized
+
+  - rule: Activate form for changing student status to graduated
+    steps:
+      - intent: change_student_status_to_graduated
+      - action: utter_change_student_status_to_graduated
+
+  - rule: Activate form for clearance request timeline
+    steps:
+      - intent: clearance_request_timeline
+      - action: utter_clearance_request_timeline
+
+  - rule: Activate form for registering graduation clearance request
+    steps:
+      - intent: register_graduation_clearance_request
+      - action: utter_register_graduation_clearance_request
+
+  - rule: Activate form for no in-person clearance required
+    steps:
+      - intent: no_in_person_clearance_required
+      - action: utter_no_in_person_clearance_required
+
+  - rule: Activate form for checking student debts for clearance
+    steps:
+      - intent: check_student_debts_for_clearance
+      - action: utter_check_student_debts_for_clearance
+
+  - rule: Activate form for tracking clearance status
+    steps:
+      - intent: track_clearance_status
+      - action: utter_track_clearance_status
+
+  - rule: Activate form for clearance action notification
+    steps:
+      - intent: clearance_action_notification
+      - action: utter_clearance_action_notification
+
+  - rule: Activate form for dorm insurance fee explanation
+    steps:
+      - intent: dorm_insurance_fee_explanation
+      - action: utter_dorm_insurance_fee_explanation
+
+  - rule: Activate form for receiving temporary graduation certificate
+    steps:
+      - intent: receive_temporary_graduation_certificate
+      - action: utter_receive_temporary_graduation_certificate
+
+  - rule: Activate form for getting translated diploma and transcripts
+    steps:
+      - intent: get_translated_diploma_and_transcripts
+      - action: utter_get_translated_diploma_and_transcripts
+
+  - rule: Activate form for reporting lost temporary graduation certificate
+    steps:
+      - intent: report_lost_temporary_graduation_certificate
+      - action: utter_report_lost_temporary_graduation_certificate # Corrected: Removed duplicate or misformatted action
+
+  - rule: Activate form for sending transcripts to Azad University
+    steps:
+      - intent: send_transcripts_to_azad_university
+      - action: utter_send_transcripts_to_azad_university
+
+  - rule: Activate form for canceling free education commitment
+    steps:
+      - intent: cancel_free_education_commitment
+      - action: utter_cancel_free_education_commitment
+
+  - rule: Activate form for receiving original diploma after issuance
+    steps:
+      - intent: receive_original_diploma_after_issuance
+      - action: utter_receive_original_diploma_after_issuance
+
+  - rule: Activate form for diploma postal delivery option
+    steps:
+      - intent: diploma_postal_delivery_option
+      - action: utter_diploma_postal_delivery_option
+
+  - rule: Activate form for first semester course units
+    steps:
+      - intent: first_semester_course_units
+      - action: utter_first_semester_course_units
+
+  - rule: Activate form for first semester courses
+    steps:
+      - intent: first_semester_courses
+      - action: utter_first_semester_courses
+
+  - rule: Activate form for second semester courses
+    steps:
+      - intent: second_semester_courses
+      - action: utter_second_semester_courses
+
+  - rule: Activate form for second semester course units
+    steps:
+      - intent: second_semester_course_units
+      - action: utter_second_semester_course_units
+
+  - rule: Activate form for third semester course units
+    steps:
+      - intent: third_semester_course_units
+      - action: utter_third_semester_course_units
+
+  - rule: Activate form for third semester courses
+    steps:
+      - intent: third_semester_courses
+      - action: utter_third_semester_courses
+
+  - rule: Activate form for fourth semester course units
+    steps:
+      - intent: fourth_semester_course_units
+      - action: utter_fourth_semester_course_units
+
+  - rule: Activate form for fourth semester courses
+    steps:
+      - intent: fourth_semester_courses
+      - action: utter_fourth_semester_courses
+
+  - rule: Activate form for list of elective courses
+    steps:
+      - intent: list_of_elective_courses
+      - action: utter_list_of_elective_courses
+
+  - rule: Activate form for specific course prerequisites
+    steps:
+      - intent: specific_course_prerequisites
+      - action: utter_specific_course_prerequisites
+
+  - rule: Activate form for number of Islamic studies units
+    steps:
+      - intent: number_of_islamic_studies_units
+      - action: utter_number_of_islamic_studies_units
+
+  - rule: Activate form for Islamic studies branches
+    steps:
+      - intent: islamic_studies_branches
+      - action: utter_islamic_studies_branches
+
+  - rule: Activate form for Islamic studies courses by branch
+    steps:
+      - intent: islamic_studies_courses_by_branch
+      - action: utter_islamic_studies_courses_by_branch
+
+  - rule: Activate form for internship course is mandatory
+    steps:
+      - intent: internship_course_is_mandatory
+      - action: utter_internship_course_is_mandatory
+
+  - rule: Activate form for internship course prerequisite units
+    steps:
+      - intent: internship_course_prerequisite_units
+      - action: utter_internship_course_prerequisite_units
+
+  - rule: Activate form for final project units
+    steps:
+      - intent: final_project_units
+      - action: utter_final_project_units
+
+  - rule: Activate form for list of laboratory courses
+    steps:
+      - intent: list_of_laboratory_courses
+      - action: utter_list_of_laboratory_courses
+
+  - rule: Activate form for network and security courses
+    steps:
+      - intent: network_and_security_courses
+      - action: utter_network_and_security_courses
+
+  - rule: Activate form for internet of things course semester
+    steps:
+      - intent: internet_of_things_course_semester
+      - action: utter_internet_of_things_course_semester
+
+  - rule: Activate form for artificial intelligence related courses
+    steps:
+      - intent: artificial_intelligence_related_courses
+      - action: utter_artificial_intelligence_related_courses
+
+  - rule: Activate form for mandatory elective courses
+    steps:
+      - intent: mandatory_elective_courses
+      - action: utter_mandatory_elective_courses
+
+  - rule: Activate form for more than two elective courses
+    steps:
+      - intent: more_than_two_elective_courses
+      - action: utter_more_than_two_elective_courses
+
+  - rule: Activate form for software development courses
+    steps:
+      - intent: software_development_courses
+      - action: utter_software_development_courses
+
+  - rule: Activate form for internship and project simultaneous enrollment
+    steps:
+      - intent: internship_and_project_simultaneous_enrollment
+      - action: utter_internship_and_project_simultaneous_enrollment
+
+  - rule: Activate form for data science and analysis courses
+    steps:
+      - intent: data_science_and_analysis_courses
+      - action: utter_data_science_and_analysis_courses
+
+  - rule: Activate form for internet of things course application
+    steps:
+      - intent: internet_of_things_course_application
+      - action: utter_internet_of_things_course_application
+
+  - rule: Activate form for Islamic studies mandatory for all students
+    steps:
+      - intent: islamic_studies_mandatory_for_all_students
+      - action: utter_islamic_studies_mandatory_for_all_students
+
+  - rule: Say computer expert info
+    steps:
+      - intent: computer_expert_info
+      - action: utter_computer_expert_info
+
+  - rule: Say Farzaneh Shoghi contact
+    steps:
+      - intent: Farzaneh_Shoghi_contact
+      - action: utter_Farzaneh_Shoghi_contact
+
+  - rule: Say invited professors
+    steps:
+      - intent: invited_professors
+      - action: utter_invited_professors
+
+  - rule: Say invited professors page
+    steps:
+      - intent: invited_professors_page
+      - action: utter_invited_professors_page
+
+  - rule: Say professors list
+    steps:
+      - intent: professors_list
+      - action: utter_professors_list
+
+  - rule: Say Toktam Zoughi email
+    steps:
+      - intent: Toktam_Zoughi_email
+      - action: utter_Toktam_Zoughi_email
+
+  - rule: Say Toktam Zoughi research interests
+    steps:
+      - intent: Toktam_Zoughi_research_interests
+      - action: utter_Toktam_Zoughi_research_interests
+
+  - rule: Say Somayeh Bakhshayee email
+    steps:
+      - intent: Somayeh_Bakhshayee_email
+      - action: utter_Somayeh_Bakhshayee_email
+
+  - rule: Say project guidance
+    steps:
+      - intent: project_guidance
+      - action: utter_project_guidance
+
+  - rule: Say computer department manager
+    steps:
+      - intent: computer_department_manager
+      - action: utter_computer_department_manager
+
+  - rule: Say shariaty computer website
+    steps:
+      - intent: shariaty_computer_website
+      - action: utter_shariaty_computer_website
+
+  - rule: Say research projects availability
+    steps:
+      - intent: research_projects_availability
+      - action: utter_research_projects_availability
+
+  - rule: Say lab facilities
+    steps:
+      - intent: lab_facilities
+      - action: utter_lab_facilities
+
+  - rule: Say alumni employment success
+    steps:
+      - intent: alumni_employment_success
+      - action: utter_alumni_employment_success
+
+  - rule: Say university employment support
+    steps:
+      - intent: university_employment_support
+      - action: utter_university_employment_support
+
+  - rule: Say project forms info
+    steps:
+      - intent: project_forms_info
+      - action: utter_project_forms_info
+
+  - rule: Say thesis project forms
+    steps:
+      - intent: thesis_project_forms
+      - action: utter_thesis_project_forms
+
+  - rule: Say internship forms
+    steps:
+      - intent: internship_forms
+      - action: utter_internship_forms
+
+  - rule: Say thesis project details
+    steps:
+      - intent: thesis_project_details
+      - action: utter_thesis_project_details
+
+  - rule: Say first semester course selection process
+    steps:
+      - intent: first_semester_course_selection_process
+      - action: utter_first_semester_course_selection_process
+
+  - rule: Say course selection method
+    steps:
+      - intent: course_selection_method
+      - action: utter_course_selection_method
+
+  - rule: Say sada system usage recommendation
+    steps:
+      - intent: sada_system_usage_recommendation
+      - action: utter_sada_system_usage_recommendation
+
+  - rule: Say minimum semester credits and consequences
+    steps:
+      - intent: minimum_semester_credits_and_consequences
+      - action: utter_minimum_semester_credits_and_consequences
+  - rule: Say maximum credit limit
+    steps:
+      - intent: maximum_credit_limit
+      - action: utter_maximum_credit_limit
+
+  - rule: Say maaref courses limit
+    steps:
+      - intent: maaref_courses_limit
+      - action: utter_maaref_courses_limit
+
+  - rule: Say course conflict prevention guide
+    steps:
+      - intent: course_conflict_prevention_guide
+      - action: utter_course_conflict_prevention_guide
+
+  - rule: Say full capacity major courses
+    steps:
+      - intent: full_capacity_major_courses
+      - action: utter_full_capacity_major_courses
+
+  - rule: Say course prerequisite conditions
+    steps:
+      - intent: course_prerequisite_conditions
+      - action: utter_course_prerequisite_conditions
+
+  - rule: Say prerequisite failure consequences
+    steps:
+      - intent: prerequisite_failure_consequences
+      - action: utter_prerequisite_failure_consequences
+
+  - rule: Say add drop policy
+    steps:
+      - intent: add_drop_policy
+      - action: utter_add_drop_policy
+
+  - rule: Say unavailable courses in sada system
+    steps:
+      - intent: unavailable_courses_in_sada_system
+      - action: utter_unavailable_courses_in_sada_system
+
+  - rule: Say unit selection confirmation time
+    steps:
+      - intent: unit_selection_confirmation_time
+      - action: utter_unit_selection_confirmation_time
+
+  - rule: Say transferred students compensatory courses
+    steps:
+      - intent: transferred_students_compensatory_courses
+      - action: utter_transferred_students_compensatory_courses
+
+  - rule: Say general and basic courses inquiry
+    steps:
+      - intent: general_and_basic_courses_inquiry
+      - action: utter_general_and_basic_courses_inquiry
+
+  - rule: Say physical education contact person
+    steps:
+      - intent: physical_education_contact_person
+      - action: utter_physical_education_contact_person
+
+  - rule: Say entrepreneurship course contact
+    steps:
+      - intent: entrepreneurship_course_contact
+      - action: utter_entrepreneurship_course_contact
+
+  - rule: Say cheating exam score calculation
+    steps:
+      - intent: cheating_exam_score_calculation
+      - action: utter_cheating_exam_score_calculation
+
+  - rule: Say failed course retake impact on gpa
+    steps:
+      - intent: failed_course_retake_impact_on_gpa
+      - action: utter_failed_course_retake_impact_on_gpa
+
+  - rule: Say optional course retake effect
+    steps:
+      - intent: optional_course_retake_effect
+      - action: utter_optional_course_retake_effect
+
+  - rule: Say day student retake fee
+    steps:
+      - intent: day_student_retake_fee
+      - action: utter_day_student_retake_fee
+
+  - rule: Say academic probation definition
+    steps:
+      - intent: academic_probation_definition
+      - action: utter_academic_probation_definition
+
+  - rule: Say probation last semester unit limit
+    steps:
+      - intent: probation_last_semester_unit_limit
+      - action: utter_probation_last_semester_unit_limit
+
+  - rule: Say conditional student credit limit
+    steps:
+      - intent: conditional_student_credit_limit
+      - action: utter_conditional_student_credit_limit
+
+  - rule: Say introduction to professor eligibility students
+    steps:
+      - intent: introduction_to_professor_eligibility_students
+      - action: utter_introduction_to_professor_eligibility_students
+
+  - rule: Say course introduction to professor
+    steps:
+      - intent: course_introduction_to_professor
+      - action: utter_course_introduction_to_professor
+
+  - rule: Say introduction to professor duration
+    steps:
+      - intent: introduction_to_professor_duration
+      - action: utter_introduction_to_professor_duration
+
+  - rule: action to emergency withdrawal conditions
+    steps:
+      - intent: emergency_withdrawal_conditions
+      - action: utter_emergency_withdrawal_conditions
+
+  - rule: action to emergency withdrawal non theoretical courses
+    steps:
+      - intent: emergency_withdrawal_non_theoretical_courses
+      - action: utter_emergency_withdrawal_non_theoretical_courses
+
+  - rule: action to emergency drop prerequisite corequisite courses
+    steps:
+      - intent: emergency_drop_prerequisite_corequisite_courses
+      - action: utter_emergency_drop_prerequisite_corequisite_courses
+
+  - rule: action to emergency drop request outcome
+    steps:
+      - intent: emergency_drop_request_outcome
+      - action: utter_emergency_drop_request_outcome
+
+  - rule: action to emergency withdrawal records
+    steps:
+      - intent: emergency_withdrawal_records
+      - action: utter_emergency_withdrawal_records
+
+  - rule: action to emergency withdrawal covid policy
+    steps:
+      - intent: emergency_withdrawal_covid_policy
+      - action: utter_emergency_withdrawal_covid_policy
+
+  - rule: action to guest student application finalization consequence
+    steps:
+      - intent: guest_student_application_finalization_consequence
+      - action: utter_guest_student_application_finalization_consequence
+
+  - rule: action to how to request transfer
+    steps:
+      - intent: how_to_request_transfer
+      - action: utter_how_to_request_transfer
+
+  - rule: action to guest student application tracking
+    steps:
+      - intent: guest_student_application_tracking
+      - action: utter_guest_student_application_tracking
+
+  - rule: action to visiting request return reason
+    steps:
+      - intent: visiting_request_return_reason
+      - action: utter_visiting_request_return_reason
+
+  - rule: action to guest student guidance contact
+    steps:
+      - intent: guest_student_guidance_contact
+      - action: utter_guest_student_guidance_contact
+
+  - rule: action to financial issues resolution
+    steps:
+      - intent: financial_issues_resolution
+      - action: utter_financial_issues_resolution
+
+  - rule: action to digital systems and hardware courses
+    steps:
+      - intent: digital_systems_and_hardware_courses
+      - action: utter_digital_systems_and_hardware_courses
+
+  - rule: action to transfer request during semester
+    steps:
+      - intent: transfer_request_during_semester
+      - action: utter_transfer_request_during_semester
+
+  - rule: action to lab course emergency drop eligibility
+    steps:
+      - intent: lab_course_emergency_drop_eligibility
+      - action: utter_lab_course_emergency_drop_eligibility
+
+  - rule: action to emergency course withdrawal for theoretical courses
+    steps:
+      - intent: emergency_course_withdrawal_for_theoretical_courses
+      - action: utter_emergency_course_withdrawal_for_theoretical_courses
+
+  - rule: action to students special cases committee
+    steps:
+      - intent: students_special_cases_committee
+      - action: utter_students_special_cases_committee
+
+  - rule: action to special cases commission application consequences
+    steps:
+      - intent: special_cases_commission_application_consequences
+      - action: utter_special_cases_commission_application_consequences
+
+  - rule: action to academic_extension_request_process
+    steps:
+      - intent: academic_extension_request_process
+      - action: utter_academic_extension_request_process
+
+  - rule: action to special cases commission application deadline
+    steps:
+      - intent: special_cases_commission_application_deadline
+      - action: utter_special_cases_commission_application_deadline
+
+  - rule: action to sajjad special cases commission application steps
+    steps:
+      - intent: sajjad_special_cases_commission_application_steps
+      - action: utter_sajjad_special_cases_commission_application_steps
+
+  - rule: action to associate degree project defense
+    steps:
+      - intent: associate_degree_project_defense
+      - action: utter_associate_degree_project_defense
+
+  - rule: action to final semester project course registration
+    steps:
+      - intent: final_semester_project_course_registration
+      - action: utter_final_semester_project_course_registration
+
+  - rule: action to project supervision capacity
+    steps:
+      - intent: project_supervision_capacity
+      - action: utter_project_supervision_capacity
+
+  - rule: action to project title selection restriction
+    steps:
+      - intent: project_title_selection_restriction
+      - action: utter_project_title_selection_restriction
+
+  - rule: action to bachelor project list location
+    steps:
+      - intent: bachelor_project_list_location
+      - action: utter_bachelor_project_list_location
+
+  - rule: action to bachelor group project eligibility
+    steps:
+      - intent: bachelor_group_project_eligibility
+      - action: utter_bachelor_group_project_eligibility
+
+  - rule: action to associate degree single project
+    steps:
+      - intent: associate_degree_single_project
+      - action: utter_associate_degree_single_project
+
+  - rule: action to project report meeting count
+    steps:
+      - intent: project_report_meeting_count
+      - action: utter_project_report_meeting_count
+
+  - rule: action to project defense extension ineligibility
+    steps:
+      - intent: project_defense_extension_ineligibility
+      - action: utter_project_defense_extension_ineligibility
+  - rule: Count each user message
+    steps:
+      - action: action_count_user_messages
+
+  - rule: Start feedback form
+    steps:
+      - action: action_check_for_feedback
+      - action: feedback_form
+      - active_loop: feedback_form
+
+  - rule: Submit feedback form
+    condition:
+      - active_loop: feedback_form
+    steps:
+      - action: feedback_form
+      - active_loop: null
+      - action: action_handle_feedback
+
+  - rule: Start feedback form
+    condition:
+      - slot_was_set:
+          - user_message_count: 5
+    steps:
+      - action: feedback_form
+      - active_loop: feedback_form
+
+  - rule: Submit feedback
+    steps:
+      - active_loop: feedback_form
+      - active_loop: null
+      - action: action_handle_feedback
+
+  - rule: Ask for feedback after interaction
+    steps:
+      - action: utter_ask_feedback # استفاده از یک عمل مشخص
+  - rule: "Respond to offensive content"
+    steps:
+      - intent: offensive_racist
+      - action: utter_offensive_racist
+  - rule: "Respond to offensive nationality"
+    steps:
+      - intent: offensive_nationality
+      - action: utter_offensive_nationality
+  - rule: "Respond to offensive mocking"
+    steps:
+      - intent: offensive_mocking
+      - action: utter_offensive_mocking
+  - rule: "Respond to offensive sexual"
+    steps:
+      - intent: offensive_sexual
+      - action: utter_offensive_sexual
+  - rule: "Respond to offensive swear"
+    steps:
+      - intent: offensive_swear
+      - action: utter_offensive_swear
+  - rule: "Respond to offensive disrespect"
+    steps:
+      - intent: offensive_disrespect
+      - action: utter_offensive_disrespect
